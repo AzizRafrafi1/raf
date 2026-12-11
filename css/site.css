@@ -379,3 +379,5 @@ html[lang="ar"] .body, html[lang="ar"] .blk p, html[lang="ar"] .blk li { line-he
   [dir="rtl"] .hero__shade { background: linear-gradient(270deg, rgba(11, 11, 15, .97) 0%, rgba(11, 11, 15, .9) 40%, rgba(11, 11, 15, .25) 72%, rgba(11, 11, 15, .45) 100%); }
 }
 [dir="rtl"] .reach em, [dir="rtl"] .case__who { direction: ltr; unicode-bidi: isolate; text-align: right; }
+.cmp__sound { z-index: 5; bottom: 18px; right: 18px; }
+.cmp__sound[aria-pressed="true"] { background: var(--hot); color: var(--ink); border-color: var(--hot); }

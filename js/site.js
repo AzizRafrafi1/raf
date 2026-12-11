@@ -93,7 +93,11 @@
   const tabName = (p) => (p.group ? `${T("cmp.podcast", "Podcast")} ${p.id.split("-").pop()}` : p.person);
   const cmpText = (p) => `<h3 class="case__title">${esc(title(p))}</h3>${who(p)}${pills(p)}${blocks(lead(p))}`;
   const before = $("#cmpBefore"), after = $("#cmpAfter"), device = $("#cmpDevice"), range = $("#cmpRange");
-  const setX = (v) => { device.style.setProperty("--x", `${v}%`); };
+  const cmpSound = $("#cmpSound");
+  let cmpAudio = false;
+  // the side that fills most of the phone is the one you hear
+  const route = (v) => { before.muted = !cmpAudio || v <= 50; after.muted = !cmpAudio || v > 50; };
+  const setX = (v) => { device.style.setProperty("--x", `${v}%`); route(Number(v)); };
   let cmpOn = false;
   const loadCmp = (id) => {
     const p = byId(id);
@@ -110,7 +114,14 @@
     const b = device.getBoundingClientRect(), v = Math.max(0, Math.min(100, ((e.clientX - b.left) / b.width) * 100));
     range.value = v; setX(v);
   };
-  device.addEventListener("pointerdown", (e) => { device.setPointerCapture(e.pointerId); if (e.pointerType === "mouse") drag(e); });
+  cmpSound.addEventListener("click", () => {
+    cmpAudio = !cmpAudio;
+    cmpSound.setAttribute("aria-pressed", String(cmpAudio));
+    cmpSound.textContent = cmpAudio ? T("reel.on", "Son : on") : T("reel.off", "Son : off");
+    route(Number(range.value));
+    if (cmpAudio) { after.play().catch(() => {}); before.play().catch(() => {}); }
+  });
+  device.addEventListener("pointerdown", (e) => { if (e.target.closest(".cmp__sound")) return; device.setPointerCapture(e.pointerId); if (e.pointerType === "mouse") drag(e); });
   device.addEventListener("pointermove", (e) => { if (device.hasPointerCapture(e.pointerId)) drag(e); });
   setInterval(() => { if (cmpOn && Math.abs(before.currentTime - after.currentTime) > 0.3 && after.currentTime < before.duration) before.currentTime = after.currentTime; }, 1000);
   after.addEventListener("ended", () => { before.currentTime = 0; });

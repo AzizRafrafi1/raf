@@ -2,6 +2,11 @@
 // reveals, loops only run while they are on screen, and full videos load only when asked for.
 (() => {
   const S = window.SITE, P = window.PROJECTS;
+  const { t: T, fill, lang } = window.I18N || { t: (k, fr) => fr, fill: (s, v) => s.replace(/\{(\w+)\}/g, (_, k) => v[k] ?? ""), lang: "fr" };
+  const rtl = lang === "ar";
+  // a project in the chosen language: its own texts, then the shared labels
+  const L = (p) => ({ ...p, ...(p.i18n?.[lang] || {}) });
+  const cat = (c) => T(`cat.${c}`, c), voice = (l) => T(`langs.${l}`, l), styleName = (s) => T(`styleName.${s}`, s);
   const $ = (q, el = document) => el.querySelector(q);
   const $$ = (q, el = document) => [...el.querySelectorAll(q)];
   const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -12,7 +17,7 @@
   const mmss = (d) => `${Math.floor(d / 60)}:${String(Math.round(d % 60)).padStart(2, "0")}`;
 
   // ---------- owner details ----------
-  $$("[data-site]").forEach((el) => { el.textContent = S[el.dataset.site]; });
+  $$("[data-site]").forEach((el) => { el.textContent = el.dataset.site === "role" ? T("role", S.role) : S[el.dataset.site]; });
   const wa = (text) => (S.whatsapp ? `https://wa.me/${S.whatsapp}?text=${encodeURIComponent(text)}` : "#contact");
   const ICONS = {
     whatsapp: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>',
@@ -21,13 +26,13 @@
     mail: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3 6.5 9 7 9-7"/></svg>',
   };
   const CONTACTS = [
-    S.whatsapp && { id: "whatsapp", name: "WhatsApp", value: S.phone, href: wa("Salut ! J'ai vu ton site."), hot: true },
+    S.whatsapp && { id: "whatsapp", name: "WhatsApp", value: S.phone, href: wa(T("contact.msg", "Salut ! J'ai vu ton site.")), hot: true },
     S.instagram && { id: "instagram", name: "Instagram", value: `@${S.instagram}`, href: `https://www.instagram.com/${S.instagram}/` },
-    S.whatsapp && { id: "phone", name: "Appeler", value: S.phone, href: `tel:+${S.whatsapp}` },
-    S.email && { id: "mail", name: "Mail", value: S.email, href: `mailto:${S.email}` },
+    S.whatsapp && { id: "phone", name: T("contact.call", "Appeler"), value: S.phone, href: `tel:+${S.whatsapp}` },
+    S.email && { id: "mail", name: T("contact.mail", "Mail"), value: S.email, href: `mailto:${S.email}` },
   ].filter(Boolean);
   const leaves = (href) => (href.startsWith("http") ? ' target="_blank" rel="noopener"' : "");
-  $("#topLinks").innerHTML = CONTACTS.map((c) => `<a class="ico${c.hot ? " ico--hot" : ""}" href="${esc(c.href)}"${leaves(c.href)} aria-label="${c.name}" title="${c.name}">${ICONS[c.id]}</a>`).join("");
+  $("#topLinks").innerHTML = CONTACTS.map((c) => `<a class="ico ico--${c.id}${c.hot ? " ico--hot" : ""}" href="${esc(c.href)}"${leaves(c.href)} aria-label="${c.name}" title="${c.name}">${ICONS[c.id]}</a>`).join("");
   $("#endLinks").innerHTML = CONTACTS.map((c) => `<a class="reach${c.hot ? " reach--hot" : ""}" href="${esc(c.href)}"${leaves(c.href)}><span class="reach__ico">${ICONS[c.id]}</span><span class="reach__txt"><b>${c.name}</b><em>${esc(c.value)}</em></span></a>`).join("");
 
   // ---------- media helper: play only while visible ----------
@@ -58,6 +63,8 @@
   // ---------- showreel ----------
   const reel = $("#reelVideo");
   $("[data-videos]").dataset.count = P.length;
+  $("[data-styles]").dataset.count = new Set(P.map((p) => p.style)).size;
+  $("#reelPhone").dataset.cursor = T("cursor.sound", "SON");
   reel.poster = url("showreel", "poster.jpg");
   reel.dataset.src = url("showreel", "showreel.mp4");
   seen.observe(reel);
@@ -65,21 +72,26 @@
   const toggleSound = () => {
     reel.muted = !reel.muted;
     sound.setAttribute("aria-pressed", String(!reel.muted));
-    sound.textContent = reel.muted ? "Son : off" : "Son : on";
+    sound.textContent = reel.muted ? T("reel.off", "Son : off") : T("reel.on", "Son : on");
     if (!reel.muted) { reel.currentTime = 0; reel.play().catch(() => {}); }
   };
   $("#reelPhone").addEventListener("click", toggleSound);
 
   // ---------- case text ----------
-  const pills = (p) => `<div class="pills"><span class="pills__hot">${esc(p.style)}</span><span>${esc(p.category)}</span><span>${esc(p.language)}</span></div>`;
-  const blocks = (p) => `
-    ${p.challenge ? `<div class="blk"><h4>Le défi</h4><p>${esc(p.challenge)}</p></div>` : ""}
-    ${p.work ? `<div class="blk"><h4>Le montage</h4><ul>${p.work.map((w) => `<li>${esc(w)}</li>`).join("")}</ul></div>` : ""}
-    ${p.deliverable ? `<div class="blk"><h4>Le résultat</h4><p>${esc(p.deliverable)}</p></div>` : ""}`;
+  const pills = (p) => `<div class="pills"><span class="pills__hot">${esc(styleName(p.style))}</span><span>${esc(cat(p.category))}</span><span>${esc(voice(p.language))}</span></div>`;
+  const blocks = (raw) => { const p = L(raw); return `
+    ${p.challenge ? `<div class="blk"><h4>${T("case.challenge", "Le défi")}</h4><p>${esc(p.challenge)}</p></div>` : ""}
+    ${p.work ? `<div class="blk"><h4>${T("case.work", "Le montage")}</h4><ul>${p.work.map((w) => `<li>${esc(w)}</li>`).join("")}</ul></div>` : ""}
+    ${p.deliverable ? `<div class="blk"><h4>${T("case.result", "Le résultat")}</h4><p>${esc(p.deliverable)}</p></div>` : ""}`; };
+  const title = (p) => L(p).title;
+  // a podcast short shows the fiche of the first short
+  const lead = (p) => (p.group ? byId(`${p.group}-1`) : p);
   const who = (p) => `<p class="case__who">${esc(p.person)}${p.handle ? ` · ${esc(p.handle)}` : ""}</p>`;
 
   // ---------- before / after ----------
-  const CMP = ["amira-thermometre", "jamal-epaules", "fadi-mhorse", "chahir-produit-gagnant", "samir-leg-curls"];
+  const CMP = [...P.filter((p) => p.group === "ecom-podcast" && p.hasBefore).map((p) => p.id), "amira-thermometre", "jamal-epaules", "fadi-mhorse", "chahir-produit-gagnant", "samir-leg-curls"];
+  const tabName = (p) => (p.group ? `${T("cmp.podcast", "Podcast")} ${p.id.split("-").pop()}` : p.person);
+  const cmpText = (p) => `<h3 class="case__title">${esc(title(p))}</h3>${who(p)}${pills(p)}${blocks(lead(p))}`;
   const before = $("#cmpBefore"), after = $("#cmpAfter"), device = $("#cmpDevice"), range = $("#cmpRange");
   const setX = (v) => { device.style.setProperty("--x", `${v}%`); };
   let cmpOn = false;
@@ -87,11 +99,11 @@
     const p = byId(id);
     before.src = url(id, "before.mp4"); after.src = url(id, "after.mp4");
     before.poster = after.poster = url(id, "poster.jpg");
-    $("#cmpText").innerHTML = `<h3 class="case__title">${esc(p.title)}</h3>${who(p)}${pills(p)}${blocks(p)}`;
+    $("#cmpText").innerHTML = cmpText(p);
     $$("#cmpTabs button").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.id === id)));
     if (cmpOn) { before.play().catch(() => {}); after.play().catch(() => {}); }
   };
-  $("#cmpTabs").innerHTML = CMP.map((id) => `<button type="button" role="tab" data-id="${id}" aria-selected="false">${esc(byId(id).person)}</button>`).join("");
+  $("#cmpTabs").innerHTML = CMP.map((id) => `<button type="button" role="tab" data-id="${id}" aria-selected="false">${esc(tabName(byId(id)))}</button>`).join("");
   $("#cmpTabs").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) loadCmp(b.dataset.id); });
   range.addEventListener("input", () => setX(range.value));
   const drag = (e) => {
@@ -106,7 +118,7 @@
     cmpOn = e.isIntersecting;
     if (cmpOn) { if (!after.src) loadCmp(CMP[0]); before.play().catch(() => {}); after.play().catch(() => {}); } else { before.pause(); after.pause(); }
   }, { threshold: 0.25 }).observe(device);
-  $("#cmpText").innerHTML = `<h3 class="case__title">${esc(byId(CMP[0]).title)}</h3>${who(byId(CMP[0]))}${pills(byId(CMP[0]))}${blocks(byId(CMP[0]))}`;
+  $("#cmpText").innerHTML = cmpText(byId(CMP[0]));
   $$("#cmpTabs button")[0].setAttribute("aria-selected", "true");
 
   // ---------- styles ----------
@@ -122,10 +134,10 @@
   $("#stylesTrack").innerHTML = STYLES.map((s, i) => `
     <article class="style" style="--bg:${s.bg};--fg:${s.fg};--ac:${s.ac}">
       <div>
-        <p class="style__n">STYLE ${String(i + 1).padStart(2, "0")} / ${String(STYLES.length).padStart(2, "0")}${i < STYLES.length - 1 ? '<span class="style__swipe">Glisse ›</span>' : ""}</p>
-        <h3 class="style__name">${s.name}</h3>
-        <p class="style__txt">${s.txt}</p>
-        <p class="style__for">Pour : ${s.who}</p>
+        <p class="style__n">${T("style.n", "STYLE")} ${String(i + 1).padStart(2, "0")} / ${String(STYLES.length).padStart(2, "0")}${i < STYLES.length - 1 ? `<span class="style__swipe">${T("style.swipe", "Glisse ›")}</span>` : ""}</p>
+        <h3 class="style__name">${T(`style.${i + 1}.name`, s.name)}</h3>
+        <p class="style__txt">${T(`style.${i + 1}.txt`, s.txt)}</p>
+        <p class="style__for">${T("style.for", "Pour :")} ${T(`style.${i + 1}.who`, s.who)}</p>
       </div>
       <div class="phone style__phone">${loop(s.id)}</div>
     </article>`).join("");
@@ -143,22 +155,22 @@
   grid.innerHTML = order.map((p) => {
     const g = groupOf(p);
     return `<article class="card" data-cat="${esc(p.category)}">
-      <button class="card__media" type="button" data-open="${p.id}" data-cursor="VOIR" aria-label="Voir ${esc(p.title)}">
+      <button class="card__media" type="button" data-open="${p.id}" data-cursor="${T("cursor.watch", "VOIR")}" aria-label="${T("work.watchAria", "Voir")} ${esc(title(p))}">
         <img src="${url(p.id, "poster.jpg")}" alt="" loading="lazy" width="720" height="1280">
         <video data-loop="${url(p.id, "loop.mp4")}" muted loop playsinline preload="none"></video>
-        <span class="card__play">▶ VOIR${p.hasBefore ? " + AVANT" : ""}</span>
+        <span class="card__play">${T("work.watch", "▶ VOIR")}${p.hasBefore ? T("work.plusBefore", " + AVANT") : ""}</span>
         <span class="card__dur">${mmss(p.dur)}</span>
       </button>
       <div class="card__body">
-        <h3 class="case__title">${esc(g.length ? "Podcast en 6 shorts" : p.title)}</h3>
+        <h3 class="case__title">${esc(g.length ? T("work.podcast", "Podcast en 6 shorts") : title(p))}</h3>
         ${who(p)}${pills(p)}${blocks(p)}
-        ${g.length ? `<div class="card__more" aria-label="Les 6 shorts">${g.map((x) => `<button type="button" data-open="${x.id}" aria-label="${esc(x.title)}"><img src="${url(x.id, "poster.jpg")}" alt="" loading="lazy"></button>`).join("")}</div>` : ""}
+        ${g.length ? `<div class="card__more" aria-label="${T("work.shorts", "Les 6 shorts")}">${g.map((x) => `<button type="button" data-open="${x.id}" aria-label="${esc(title(x))}"><img src="${url(x.id, "poster.jpg")}" alt="" loading="lazy"></button>`).join("")}</div>` : ""}
       </div>
     </article>`;
   }).join("");
 
   const cats = ["Tout", ...new Set(order.map((p) => p.category))];
-  chips.innerHTML = cats.map((c, i) => `<button type="button" aria-pressed="${i === 0}">${esc(c)}</button>`).join("");
+  chips.innerHTML = cats.map((c, i) => `<button type="button" data-cat="${esc(c)}" aria-pressed="${i === 0}">${esc(i ? cat(c) : T("work.all", "Tout"))}</button>`).join("");
   const LIMIT = 6;
   let expanded = false, current = "Tout";
   const applyFilter = () => {
@@ -177,7 +189,7 @@
   chips.addEventListener("click", (e) => {
     const b = e.target.closest("button");
     if (!b) return;
-    current = b.textContent;
+    current = b.dataset.cat;
     $$("button", chips).forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
     applyFilter();
     if (!reduced && window.gsap) gsap.from($$(".card:not([hidden])", grid), { y: 26, opacity: 0, duration: 0.4, stagger: 0.04, ease: "power3.out" });
@@ -210,13 +222,13 @@
     $$("button", boxSwitch).forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.v === v)));
   };
   const open = (id) => {
-    const p = byId(id), lead = p.group ? byId(`${p.group}-1`) : p;
+    const p = byId(id);
     boxId = id;
     boxSwitch.hidden = !p.hasBefore;
     boxVideo.currentTime = 0;
     setVersion("after");
-    $("#boxText").innerHTML = `<h3 class="case__title">${esc(p.title)}</h3>${who(p)}${pills(p)}${blocks(lead)}
-      <a class="btn btn--hot" style="margin-top:20px" href="${wa(`Salut ! J'ai vu « ${p.title} » et je veux la même chose.`)}" target="_blank" rel="noopener">Je veux ça pour ma page</a>`;
+    $("#boxText").innerHTML = `<h3 class="case__title">${esc(title(p))}</h3>${who(p)}${pills(p)}${blocks(lead(p))}
+      <a class="btn btn--hot" style="margin-top:20px" href="${wa(fill(T("box.msg", "Salut ! J'ai vu « {title} » et je veux la même chose."), { title: title(p) }))}" target="_blank" rel="noopener">${T("box.cta", "Je veux ça pour ma page")}</a>`;
     box.showModal();
     box.scrollTop = 0;
     box.focus(); // otherwise a phone draws the focus ring on the close button
@@ -232,7 +244,7 @@
   // ---------- tools ----------
   const tools = S.tools || [];
   $("#toolsBlock").hidden = !tools.length;
-  $("#tools").innerHTML = tools.map((t) => `<li class="tool" style="--tb:${t.bg};--tf:${t.fg}"><span class="tool__ico" aria-hidden="true">${esc(t.short)}</span><span class="tool__txt"><b>${esc(t.name)}</b><em>${esc(t.role)}</em></span></li>`).join("");
+  $("#tools").innerHTML = tools.map((t) => `<li class="tool" style="--tb:${t.bg};--tf:${t.fg}"><span class="tool__ico" aria-hidden="true">${esc(t.short)}</span><span class="tool__txt"><b>${esc(t.name)}</b><em>${esc(T(`tool.${t.role}`, t.role))}</em></span></li>`).join("");
 
   // ---------- offers ----------
   const OFFERS = [
@@ -243,22 +255,22 @@
     { id: "podcast", for: "Podcasts", name: "PODCAST EN 6 SHORTS", items: ["1 épisode complet", "Les 6 meilleurs moments", "Cadrage vertical sur la personne qui parle"] },
     { id: "signature", for: "Marques", name: "STYLE SIGNATURE", items: ["Un style créé pour ta marque", "Couleurs, typo, sons et fin de vidéo", "Réutilisable sur toutes tes vidéos"] },
   ];
-  $("#offers").innerHTML = OFFERS.map((o) => `
+  $("#offers").innerHTML = OFFERS.map((raw) => { const o = { ...raw, for: T(`offer.${raw.id}.for`, raw.for), name: T(`offer.${raw.id}.name`, raw.name), items: T(`offer.${raw.id}.items`, raw.items) }; return `
     <article class="offer${o.top ? " offer--top" : ""}">
       <p class="offer__for">${esc(o.for)}</p>
       <h3>${esc(o.name)}</h3>
       <ul>${o.items.map((i) => `<li>${esc(i)}</li>`).join("")}</ul>
       <div class="offer__foot">
-        <p class="offer__price">${esc(S.prices[o.id] || "Prix sur demande")}</p>
-        <a class="btn" data-wa="Salut ! Je suis intéressé par l'offre ${esc(o.name)}." href="#contact">Choisir</a>
+        <p class="offer__price">${esc(S.prices[o.id] || T("offers.price", "Prix sur demande"))}</p>
+        <a class="btn" data-wa="${esc(fill(T("offers.msg", "Salut ! Je suis intéressé par l'offre {name}."), { name: o.name }))}" href="#contact">${T("offers.choose", "Choisir")}</a>
       </div>
-    </article>`).join("");
+    </article>`; }).join("");
 
   // ---------- request builder ----------
   const CHOICES = {
-    type: ["Reels", "Pub produit", "Podcast en shorts", "Style sur mesure"],
-    count: ["1 vidéo", "4 par mois", "8 par mois", "Je ne sais pas encore"],
-    sector: ["Coaching / gym", "E-commerce", "Téléphonie", "Mode", "Food", "Voyage", "Autre"],
+    type: T("builder.types", ["Reels", "Pub produit", "Podcast en shorts", "Style sur mesure"]),
+    count: T("builder.counts", ["1 vidéo", "4 par mois", "8 par mois", "Je ne sais pas encore"]),
+    sector: T("builder.sectors", ["Coaching / gym", "E-commerce", "Téléphonie", "Mode", "Food", "Voyage", "Autre"]),
   };
   $$(".opts").forEach((box2) => {
     const n = box2.dataset.name;
@@ -267,19 +279,20 @@
   const form = $("#builder"), msg = $("#builderMsg"), send = $("#builderSend");
   const buildMsg = () => {
     const f = new FormData(form);
-    const text = `Salut ! Je cherche : ${f.get("type")} (${f.get("count").toLowerCase()}). Mon secteur : ${f.get("sector").toLowerCase()}.`;
+    const text = fill(T("builder.msg", "Salut ! Je cherche : {type} ({count}). Mon secteur : {sector}."), { type: f.get("type"), count: f.get("count").toLowerCase(), sector: f.get("sector").toLowerCase() });
     msg.textContent = text;
     send.href = wa(text);
-    send.textContent = S.whatsapp ? "Envoyer sur WhatsApp" : "Copier le message";
+    send.textContent = S.whatsapp ? T("builder.send", "Envoyer sur WhatsApp") : T("builder.copy", "Copier le message");
     send.dataset.text = text;
   };
   form.addEventListener("change", buildMsg);
   send.addEventListener("click", (e) => {
     if (S.whatsapp) return;
     e.preventDefault();
-    navigator.clipboard?.writeText(send.dataset.text).then(() => { send.textContent = "Copié"; }).catch(() => {});
+    navigator.clipboard?.writeText(send.dataset.text).then(() => { send.textContent = T("builder.copied", "Copié"); }).catch(() => {});
   });
   buildMsg();
+  $$("[data-wa-i]").forEach((a) => { a.dataset.wa = T(a.dataset.waI, a.dataset.wa); });
   $$("[data-wa]").forEach((a) => { if (S.whatsapp) { a.href = wa(a.dataset.wa); a.target = "_blank"; a.rel = "noopener"; } });
 
   // ---------- timecode + playhead ----------
@@ -290,7 +303,7 @@
   const ticks = $("#railTicks");
   const layoutRail = () => {
     const max = document.documentElement.scrollHeight - innerHeight;
-    ticks.innerHTML = tracks.map((t) => `<span data-t="${esc(t.dataset.track)}" style="top:${Math.min(100, (t.offsetTop / max) * 100)}%"><em>${esc(t.dataset.track)}</em></span>`).join("");
+    ticks.innerHTML = tracks.map((t) => `<span data-t="${esc(t.dataset.track)}" style="top:${Math.min(100, (t.offsetTop / max) * 100)}%"><em>${esc(T(`track.${t.dataset.track}`, t.dataset.track))}</em></span>`).join("");
   };
   const onScroll = () => {
     const max = document.documentElement.scrollHeight - innerHeight;
@@ -396,7 +409,7 @@
         scrollTrigger: { trigger: "#styles", start: "top top", end: () => `+=${travel() * 0.6}`, pin: ".styles__pin", scrub: 0.5, invalidateOnRefresh: true,
           snap: { snapTo: 1 / steps, duration: { min: 0.2, max: 0.5 }, delay: 0.08, ease: "power2.inOut" } } });
       // the playhead crosses the four clips
-      gsap.fromTo("#tlHead", { left: "0%" }, { left: "100%", ease: "none", scrollTrigger: { trigger: "#tl", start: "top 75%", end: "bottom 45%", scrub: true } });
+      gsap.fromTo("#tlHead", { left: rtl ? "100%" : "0%" }, { left: rtl ? "0%" : "100%", ease: "none", scrollTrigger: { trigger: "#tl", start: "top 75%", end: "bottom 45%", scrub: true } });
     });
 
     gsap.from(".tl__clip", { y: 30, opacity: 0, duration: 0.5, stagger: 0.09, ease: "power3.out", scrollTrigger: { trigger: "#tl", start: "top 82%" } });

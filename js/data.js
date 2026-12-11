@@ -20,6 +20,30 @@ window.PROJECTS = [
   "deliverable": "Pub verticale de 35 s prête à sponsoriser, avec prix, programme et contact.",
   "posterAt": 8.7,
   "loopAt": 9,
+  "i18n": {
+   "en": {
+    "title": "Sponsored Umrah ad",
+    "challenge": "A raw video filmed at the office, with no subtitles, that had to sell an Umrah trip as a sponsored ad.",
+    "work": [
+     "Tawaf footage on the word « Umrah », hotel door and interior on « 5 stars »",
+     "Animated map from the hotel to the Haram, and a flight map to Saudi Arabia",
+     "Price cards, brand colour and quiet sounds that suit the subject",
+     "Silences cut with punch-zooms to keep the pace"
+    ],
+    "deliverable": "A 35 s vertical ad ready to sponsor, with prices, programme and contact."
+   },
+   "ar": {
+    "title": "إشهار مموّل للعمرة",
+    "challenge": "فيديو خام متصوّر في المكتب، بلا ترجمة، و لازمو يبيع رحلة عمرة في إشهار مموّل.",
+    "work": [
+     "لقطة من الطواف على كلمة « عمرة »، باب الأوتيل و داخلو على « 5 نجوم »",
+     "خريطة متحرّكة من الأوتيل للحرم، و خريطة الطيارة للسعودية",
+     "كروت الأسوام، لون الماركة و أصوات هادية تمشي مع الموضوع",
+     "السكتات مقصوصة بزوم سريع باش يقعد الريتم"
+    ],
+    "deliverable": "إشهار عمودي 35 ثانية حاضر للتمويل، فيه الأسوام، البرنامج و التواصل."
+   }
+  },
   "hasBefore": true,
   "dur": 34.7
  },
@@ -43,6 +67,30 @@ window.PROJECTS = [
   "deliverable": "Reel promo de 67 s dans un style tech créé pour la boutique.",
   "posterAt": 1.4,
   "loopAt": 0.5,
+  "i18n": {
+   "en": {
+    "title": "M-HORSE 17 Pro Max review",
+    "challenge": "A phone review filmed in the shop, with music under the voice and specs that are hard to remember.",
+    "work": [
+     "Voice separated from the original music",
+     "Dark studio with a teal accent, a 3D phone that plays the video",
+     "Every spec becomes visual proof: memory, screen, camera, battery, USB-C",
+     "Ends with the shop's real details: number, town, page"
+    ],
+    "deliverable": "A 67 s promo reel in a tech style made for the shop."
+   },
+   "ar": {
+    "title": "ريفيو M-HORSE 17 Pro Max",
+    "challenge": "ريفيو تليفون متصوّر في الحانوت، فيه موسيقى تحت الصوت و مواصفات صعيب تتفكّرهم.",
+    "work": [
+     "الصوت مفصول على الموسيقى الأصلية",
+     "ستوديو مظلم بلون تيل، و تليفون 3D يشغّل الفيديو",
+     "كل ميزة تولّي برهان يتشاف: الذاكرة، الشاشة، الكاميرا، البطارية، USB-C",
+     "النهاية بمعلومات الحانوت الحقيقية: النومرو، البلاد، الصفحة"
+    ],
+    "deliverable": "ريل ترويجي 67 ثانية بستايل تكنولوجي مخدوم للحانوت."
+   }
+  },
   "hasBefore": true,
   "dur": 67.1
  },
@@ -66,6 +114,30 @@ window.PROJECTS = [
   "deliverable": "Reel éditorial de 30 s, avec la page en héros à la fin.",
   "posterAt": 3.6,
   "loopAt": 2.5,
+  "i18n": {
+   "en": {
+    "title": "Winning product",
+    "challenge": "A static podcast clip with burned subtitles and a watermark, to turn into content that stops the scroll.",
+    "work": [
+     "A purple editorial style made for the podcast",
+     "Serif type in small/giant pairs, 3D objects, ghost words",
+     "Video placed in cards to hide the old subtitles",
+     "A sound on every element and music composed to measure"
+    ],
+    "deliverable": "A 30 s editorial reel, with the page as the hero at the end."
+   },
+   "ar": {
+    "title": "منتوج رابح",
+    "challenge": "مقطع بودكاست ثابت فيه ترجمة محروقة و علامة مائية، لازمو يولّي محتوى يوقّف السكرول.",
+    "work": [
+     "ستايل مجلّة بنفسجي مخدوم للبودكاست",
+     "كتيبة سيريف صغيرة و كبيرة، أشياء 3D و كلمات خفيفة في الخلفية",
+     "الفيديو داخل كروت باش تتغطّى الترجمة القديمة",
+     "صوت على كل عنصر و موسيقى مكتوبة على القياس"
+    ],
+    "deliverable": "ريل 30 ثانية بستايل مجلّة، و الصفحة هي البطلة في الآخر."
+   }
+  },
   "hasBefore": true,
   "dur": 30.7
  },
@@ -89,6 +161,30 @@ window.PROJECTS = [
   "deliverable": "Reel de 42 s centré sur l'athlète, avec le programme lisible.",
   "posterAt": 0.9,
   "loopAt": 16,
+  "i18n": {
+   "en": {
+    "title": "Shoulder programme",
+    "challenge": "An already edited video of an IFBB PRO athlete, with burned titles and cards. His face had to stay the hero.",
+    "work": [
+     "Old cards covered by a clean programme card",
+     "Effects always smaller than the face",
+     "Voice cleaned alone, music adjusted",
+     "Logo and Instagram at the end"
+    ],
+    "deliverable": "A 42 s reel centred on the athlete, with a readable programme."
+   },
+   "ar": {
+    "title": "برنامج الأكتاف",
+    "challenge": "فيديو ممنتج من قبل لبطل IFBB PRO، فيه عناوين و كروت محروقة. وجهو لازم يقعد هو البطل.",
+    "work": [
+     "الكروت القديمة مغطية بكارت برنامج نظيف",
+     "الإفكتات ديما أصغر من الوجه",
+     "الصوت منظّف وحدو و الموسيقى معدّلة",
+     "اللوغو و الإنستغرام في الآخر"
+    ],
+    "deliverable": "ريل 42 ثانية مركّز على البطل، و البرنامج يتقرا بالواضح."
+   }
+  },
   "hasBefore": true,
   "dur": 41.9
  },
@@ -112,6 +208,30 @@ window.PROJECTS = [
   "deliverable": "Pub produit de 60 s qui mène à la commande.",
   "posterAt": 12.6,
   "loopAt": 11,
+  "i18n": {
+   "en": {
+    "title": "Shilajit ad",
+    "challenge": "A seller talking to the camera: the product had to sell without hiding the person.",
+    "work": [
+     "Product as the hero, benefits shown as proof",
+     "Figures he quotes turned into animated cards",
+     "Logo redrawn in the brand colours",
+     "A clear call to action at the end"
+    ],
+    "deliverable": "A 60 s product ad that leads to the order."
+   },
+   "ar": {
+    "title": "إشهار الشيلاجيت",
+    "challenge": "بيّاع يحكي قدّام الكاميرا: المنتوج لازم يتباع من غير ما نخبّيو الشخص.",
+    "work": [
+     "المنتوج هو البطل، و الفوايد تبان كيف البراهين",
+     "الأرقام اللي يقولها تولّي كروت متحرّكة",
+     "اللوغو معاود بألوان الماركة",
+     "دعوة واضحة للطلب في الآخر"
+    ],
+    "deliverable": "إشهار منتوج 60 ثانية يوصّل للطلب."
+   }
+  },
   "hasBefore": true,
   "dur": 60.4
  },
@@ -135,6 +255,30 @@ window.PROJECTS = [
   "deliverable": "Pub e-commerce de 32 s en 1080×1920 à partir d'une vidéo très compressée.",
   "posterAt": 22.6,
   "loopAt": 21,
+  "i18n": {
+   "en": {
+    "title": "Sunphor thermometer ad",
+    "challenge": "A video received on WhatsApp at 352×624, with burned subtitles, emojis and arrows.",
+    "work": [
+     "Image reworked and reframed to drop the old elements",
+     "Product as the hero, benefits as proof, a list of selling points",
+     "Full sound design and music under the voice",
+     "« Order now » button to sell"
+    ],
+    "deliverable": "A 32 s e-commerce ad in 1080×1920 from a heavily compressed video."
+   },
+   "ar": {
+    "title": "إشهار ترمومتر Sunphor",
+    "challenge": "فيديو جا على واتساب بـ 352×624، فيه ترجمة، إيموجي و فلاش محروقين.",
+    "work": [
+     "الصورة معاودة و مكدرة من جديد باش تطيح العناصر القديمة",
+     "المنتوج هو البطل، الفوايد كيف البراهين، و قائمة الحجج",
+     "ساوند ديزاين كامل و موسيقى تحت الصوت",
+     "بوتون « اطلب توّا » باش يبيع"
+    ],
+    "deliverable": "إشهار إي كومرس 32 ثانية بـ 1080×1920 من فيديو مضغوط برشا."
+   }
+  },
   "hasBefore": true,
   "dur": 31.8
  },
@@ -158,6 +302,30 @@ window.PROJECTS = [
   "deliverable": "Reel éducatif de 54 s, prêt pour un public international.",
   "posterAt": 16.4,
   "loopAt": 15,
+  "i18n": {
+   "en": {
+    "title": "Leg curls before squats",
+    "challenge": "An English reel already edited, full of subtitles, diagrams and a fake Instagram profile.",
+    "work": [
+     "Old elements covered, background cleaned behind the coach",
+     "Anatomy diagrams redone in glass",
+     "THE SAMIR EFFECT wordmark rebuilt",
+     "Voice alone, a sound on every element"
+    ],
+    "deliverable": "A 54 s educational reel, ready for an international audience."
+   },
+   "ar": {
+    "title": "Leg curls قبل السكوات",
+    "challenge": "ريل بالإنجليزي ممنتج من قبل، معبّي بالترجمة، الرسومات و بروفيل إنستغرام مزيّف.",
+    "work": [
+     "العناصر القديمة مغطية، و الخلفية منظفة ورا الكوتش",
+     "رسومات التشريح معاودة بالبلّار",
+     "اللوغو THE SAMIR EFFECT معاود من جديد",
+     "الصوت وحدو، و صوت على كل عنصر"
+    ],
+    "deliverable": "ريل تعليمي 54 ثانية، حاضر لجمهور عالمي."
+   }
+  },
   "hasBefore": true,
   "dur": 53.5
  },
@@ -181,6 +349,30 @@ window.PROJECTS = [
   "deliverable": "Reel produit de 66 s.",
   "posterAt": 33,
   "loopAt": 32,
+  "i18n": {
+   "en": {
+    "title": "Foldable iPhone Duo",
+    "challenge": "A hands-on of a phone with its original music: the product had to stay the subject.",
+    "work": [
+     "Phone footage kept alive inside glass cards",
+     "Voice separated and light music composed",
+     "Sound design timed to every element",
+     "The shop's page as the hero at the end"
+    ],
+    "deliverable": "A 66 s product reel."
+   },
+   "ar": {
+    "title": "iPhone Duo الطوّاي",
+    "challenge": "تجربة تليفون بالموسيقى الأصلية متاعها: المنتوج لازم يقعد هو الموضوع.",
+    "work": [
+     "فيديو التليفون يقعد حيّ داخل كروت بلّار",
+     "الصوت مفصول و موسيقى خفيفة مكتوبة",
+     "ساوند ديزاين مركّب على كل عنصر",
+     "صفحة الحانوت هي البطلة في الآخر"
+    ],
+    "deliverable": "ريل منتوج 66 ثانية."
+   }
+  },
   "hasBefore": true,
   "dur": 65.7
  },
@@ -204,6 +396,30 @@ window.PROJECTS = [
   "deliverable": "Reel de 28 s.",
   "posterAt": 17,
   "loopAt": 15.5,
+  "i18n": {
+   "en": {
+    "title": "How to dress well",
+    "challenge": "Fashion tips with burned stickers, and a face that had to stay bigger than the effects.",
+    "work": [
+     "Stickers removed from the image",
+     "Clothes illustrated with comparison cards",
+     "Voice cleaned and music",
+     "Logo and Instagram page at the end"
+    ],
+    "deliverable": "A 28 s reel."
+   },
+   "ar": {
+    "title": "كيفاش تلبس مليح",
+    "challenge": "نصايح موضة فيها ستيكرز محروقة، و الوجه لازم يقعد أكبر من الإفكتات.",
+    "work": [
+     "الستيكرز مفسوخة من الصورة",
+     "الحوايج مفسّرة بكروت مقارنة",
+     "صوت منظّف و موسيقى",
+     "اللوغو و صفحة الإنستغرام في الآخر"
+    ],
+    "deliverable": "ريل 28 ثانية."
+   }
+  },
   "hasBefore": true,
   "dur": 27.6
  },
@@ -227,6 +443,30 @@ window.PROJECTS = [
   "deliverable": "Reel de 56 s.",
   "posterAt": 28.4,
   "loopAt": 27,
+  "i18n": {
+   "en": {
+    "title": "Isolation exercises",
+    "challenge": "One 52 s shot to camera, mixing Darija and French, to make dynamic.",
+    "work": [
+     "Word-by-word subtitles in two languages",
+     "Cards and gauges on the key ideas",
+     "Energetic gym music",
+     "Brand wordmark rebuilt as a vector"
+    ],
+    "deliverable": "A 56 s reel."
+   },
+   "ar": {
+    "title": "تمارين العزل",
+    "challenge": "لقطة وحدة 52 ثانية قدّام الكاميرا، بالدارجة و الفرنسي، لازمها تولّي فيها حركة.",
+    "work": [
+     "ترجمة كلمة بكلمة بزوز لغات",
+     "كروت و عدّادات على الأفكار المهمّة",
+     "موسيقى جيم فيها طاقة",
+     "لوغو الماركة معاود فيكتور"
+    ],
+    "deliverable": "ريل 56 ثانية."
+   }
+  },
   "hasBefore": true,
   "dur": 56.2
  },
@@ -248,6 +488,30 @@ window.PROJECTS = [
    "Logo et Instagram à la fin"
   ],
   "deliverable": "Vidéo de 175 s.",
+  "i18n": {
+   "en": {
+    "title": "Losing fat",
+    "challenge": "A long format of almost 3 minutes, to keep interesting until the end.",
+    "work": [
+     "Visuals renewed all along the video",
+     "The face always comes first",
+     "Voice alone, sounds and music",
+     "Logo and Instagram at the end"
+    ],
+    "deliverable": "A 175 s video."
+   },
+   "ar": {
+    "title": "نقّص الشحم",
+    "challenge": "فورما طويلة قريب 3 دقايق، لازمها تقعد تشدّ للآخر.",
+    "work": [
+     "الفيزييل يتجدّد على طول الفيديو",
+     "الوجه ديما هو الأوّل",
+     "الصوت وحدو، أصوات و موسيقى",
+     "اللوغو و الإنستغرام في الآخر"
+    ],
+    "deliverable": "فيديو 175 ثانية."
+   }
+  },
   "hasBefore": true,
   "dur": 178.7
  },
@@ -270,6 +534,30 @@ window.PROJECTS = [
   ],
   "deliverable": "Reel de 60 s.",
   "posterAt": 3,
+  "i18n": {
+   "en": {
+    "title": "Gym diary: back day",
+    "challenge": "A gym vlog with burned labels and stickers.",
+    "work": [
+     "Old elements covered",
+     "Voice cleaned",
+     "A sound on every element and music",
+     "Redbeard mascot and Instagram at the end"
+    ],
+    "deliverable": "A 60 s reel."
+   },
+   "ar": {
+    "title": "يوميات الجيم: الظهر",
+    "challenge": "فلوغ جيم فيه ليبالات و ستيكرز محروقين.",
+    "work": [
+     "العناصر القديمة مغطية",
+     "الصوت منظّف",
+     "صوت على كل عنصر و موسيقى",
+     "ماسكوت Redbeard و الإنستغرام في الآخر"
+    ],
+    "deliverable": "ريل 60 ثانية."
+   }
+  },
   "hasBefore": true,
   "dur": 59.8
  },
@@ -292,6 +580,30 @@ window.PROJECTS = [
   ],
   "deliverable": "Reel de 44 s.",
   "posterAt": 2.2,
+  "i18n": {
+   "en": {
+    "title": "Chest day",
+    "challenge": "A chest session to make clear and energetic.",
+    "work": [
+     "Exercises explained in cards",
+     "Voice alone",
+     "Sounds and music",
+     "Brand at the end"
+    ],
+    "deliverable": "A 44 s reel."
+   },
+   "ar": {
+    "title": "نهار الصدر",
+    "challenge": "سيانس صدر لازمها تولّي واضحة و فيها طاقة.",
+    "work": [
+     "التمارين مفسّرة في كروت",
+     "الصوت وحدو",
+     "أصوات و موسيقى",
+     "الماركة في الآخر"
+    ],
+    "deliverable": "ريل 44 ثانية."
+   }
+  },
   "hasBefore": true,
   "dur": 44.1
  },
@@ -313,6 +625,30 @@ window.PROJECTS = [
    "Page et numéro à la fin"
   ],
   "deliverable": "Reel d'information.",
+  "i18n": {
+   "en": {
+    "title": "Umrah guide",
+    "challenge": "A 71 s talk to camera at the office, with burned subtitles, on a subject that calls for respect.",
+    "work": [
+     "Cards that hide the original subtitles",
+     "Images instead of the office",
+     "A music-free ambience that suits Umrah",
+     "Page and number at the end"
+    ],
+    "deliverable": "An information reel."
+   },
+   "ar": {
+    "title": "دليل العمرة",
+    "challenge": "حديث 71 ثانية قدّام الكاميرا في المكتب، فيه ترجمة محروقة، على موضوع يستحقّ الاحترام.",
+    "work": [
+     "كروت تغطّي الترجمة الأصلية",
+     "تصاور في بلاصة المكتب",
+     "جو هادي بلا موسيقى يمشي مع العمرة",
+     "الصفحة و النومرو في الآخر"
+    ],
+    "deliverable": "ريل معلومات."
+   }
+  },
   "hasBefore": true,
   "dur": 71.4
  },
@@ -335,6 +671,30 @@ window.PROJECTS = [
   ],
   "deliverable": "Reel de 44 s.",
   "posterAt": 2.3,
+  "i18n": {
+   "en": {
+    "title": "The hamstrings",
+    "challenge": "An already edited video: the old subtitles and cards had to disappear.",
+    "work": [
+     "Original subtitles covered by a glass bar",
+     "New anatomy cards",
+     "Sounds and music",
+     "Logo and Instagram at the end"
+    ],
+    "deliverable": "A 44 s reel."
+   },
+   "ar": {
+    "title": "عضلات الفخذ الخلفية",
+    "challenge": "فيديو ممنتج من قبل: الترجمة و الكروت القديمة لازمهم يختفيو.",
+    "work": [
+     "الترجمة الأصلية مغطية ببارة بلّار",
+     "كروت تشريح جديدة",
+     "أصوات و موسيقى",
+     "اللوغو و الإنستغرام في الآخر"
+    ],
+    "deliverable": "ريل 44 ثانية."
+   }
+  },
   "hasBefore": true,
   "dur": 46.4
  },
@@ -357,6 +717,30 @@ window.PROJECTS = [
   ],
   "deliverable": "Reel de 50 s.",
   "posterAt": 12.4,
+  "i18n": {
+   "en": {
+    "title": "Hydration",
+    "challenge": "Second episode of a series: it had to stay consistent with the first.",
+    "work": [
+     "Same visual recipe as episode 1",
+     "« Hydration » search typed on screen",
+     "Voice cleaned and music composed",
+     "End card of the SSM gym"
+    ],
+    "deliverable": "A 50 s reel."
+   },
+   "ar": {
+    "title": "شرب الماء",
+    "challenge": "الحلقة الثانية من سلسلة: لازمها تقعد كيف الأولى.",
+    "work": [
+     "نفس الوصفة البصرية متاع الحلقة 1",
+     "بحث « hydratation » يتكتب على الشاشة",
+     "صوت منظّف و موسيقى مكتوبة",
+     "كارت النهاية متاع صالة SSM"
+    ],
+    "deliverable": "ريل 50 ثانية."
+   }
+  },
   "hasBefore": true,
   "dur": 49.7
  },
@@ -379,6 +763,30 @@ window.PROJECTS = [
   ],
   "deliverable": "Reel en style Crystal Glass.",
   "posterAt": 30.7,
+  "i18n": {
+   "en": {
+    "title": "Recovery",
+    "challenge": "A reel full of burned effects, to redo in a premium style.",
+    "work": [
+     "Pastel glass world",
+     "Voice cleaned",
+     "Sounds and music",
+     "SSM gym and pages at the end"
+    ],
+    "deliverable": "A reel in the Crystal Glass style."
+   },
+   "ar": {
+    "title": "الريكوفري",
+    "challenge": "ريل معبّي إفكتات محروقة، لازمو يتعاود بستايل فخم.",
+    "work": [
+     "عالم بلّار بألوان باستيل",
+     "صوت منظّف",
+     "أصوات و موسيقى",
+     "صالة SSM و الصفحات في الآخر"
+    ],
+    "deliverable": "ريل بستايل Crystal Glass."
+   }
+  },
   "hasBefore": true,
   "dur": 55.7
  },
@@ -402,6 +810,30 @@ window.PROJECTS = [
   "deliverable": "Reel sportif.",
   "posterAt": 25.6,
   "loopAt": 24,
+  "i18n": {
+   "en": {
+    "title": "Recovery Pulse",
+    "challenge": "The same video, this time in a very energetic sporty duotone style.",
+    "work": [
+     "Image restored before the edit",
+     "Magenta, violet and blue duotone",
+     "Stronger hooks and pro sounds",
+     "Gym logo and pages at the end"
+    ],
+    "deliverable": "A sport reel."
+   },
+   "ar": {
+    "title": "Recovery Pulse",
+    "challenge": "نفس الفيديو، المرّة هاذي بستايل رياضي بلونين فيه برشا طاقة.",
+    "work": [
+     "الصورة مصلّحة قبل المونتاج",
+     "ألوان ماجنتا، بنفسجي و أزرق",
+     "هوكات أقوى و أصوات برو",
+     "لوغو الصالة و الصفحات في الآخر"
+    ],
+    "deliverable": "ريل رياضي."
+   }
+  },
   "hasBefore": true,
   "dur": 50.6
  },
@@ -425,6 +857,30 @@ window.PROJECTS = [
   "deliverable": "Reel recette de 43 s.",
   "posterAt": 30.4,
   "loopAt": 29,
+  "i18n": {
+   "en": {
+    "title": "Melon recipe",
+    "challenge": "A recipe: the edit should never hide the cooking.",
+    "work": [
+     "Video kept inside glass cards",
+     "Ingredient list that fills up",
+     "Badges for the steps",
+     "Sounds and music"
+    ],
+    "deliverable": "A 43 s recipe reel."
+   },
+   "ar": {
+    "title": "وصفة بالبطيخ",
+    "challenge": "وصفة: المونتاج ما لازموش يخبّي الطياب أبدا.",
+    "work": [
+     "الفيديو داخل كروت بلّار",
+     "قائمة المكوّنات تتعمّر شوية بشوية",
+     "بادجات للمراحل",
+     "أصوات و موسيقى"
+    ],
+    "deliverable": "ريل وصفة 43 ثانية."
+   }
+  },
   "hasBefore": true,
   "dur": 43.4
  },
@@ -447,6 +903,30 @@ window.PROJECTS = [
   ],
   "deliverable": "Reel recette.",
   "posterAt": 9.5,
+  "i18n": {
+   "en": {
+    "title": "Voice-over recipe",
+    "challenge": "A voice-over on cooking footage: the food stayed the subject.",
+    "work": [
+     "Cooking shots enhanced",
+     "Ingredient and step cards",
+     "Original voice kept",
+     "Sounds and music"
+    ],
+    "deliverable": "A recipe reel."
+   },
+   "ar": {
+    "title": "وصفة بصوت فوق التصاور",
+    "challenge": "صوت فوق لقطات طياب: الماكلة قعدت هي الموضوع.",
+    "work": [
+     "لقطات الطياب مبرّزة",
+     "كروت المكوّنات و المراحل",
+     "الصوت الأصلي محفوظ",
+     "أصوات و موسيقى"
+    ],
+    "deliverable": "ريل وصفة."
+   }
+  },
   "hasBefore": true,
   "dur": 38
  },
@@ -470,6 +950,30 @@ window.PROJECTS = [
   "deliverable": "Lookbook vidéo pour une marque de mode.",
   "posterAt": 26.2,
   "loopAt": 25,
+  "i18n": {
+   "en": {
+    "title": "Baggy Joggers, 6 looks",
+    "challenge": "Show the same trousers in six looks, with a clean brand image.",
+    "work": [
+     "A studio lookbook style created for the brand",
+     "Model cut out and animated sets",
+     "Colour corrected for the product's grey",
+     "Price and brand only at the end"
+    ],
+    "deliverable": "A video lookbook for a fashion brand."
+   },
+   "ar": {
+    "title": "Baggy Joggers، 6 لوكات",
+    "challenge": "نوريو نفس السروال في 6 لوكات، مع صورة ماركة نظيفة.",
+    "work": [
+     "ستايل لوكبوك ستوديو مخدوم للماركة",
+     "الموديل مقصوص و ديكورات تتحرّك",
+     "اللون مصلّح على رمادي المنتوج",
+     "السوم و الماركة في الآخر برك"
+    ],
+    "deliverable": "لوكبوك فيديو لماركة موضة."
+   }
+  },
   "hasBefore": true,
   "dur": 52.1
  },
@@ -483,7 +987,7 @@ window.PROJECTS = [
   "person": "Ecom Podcast",
   "handle": "@the.ecompodcast",
   "language": "Darija",
-  "sync": false,
+  "sync": true,
   "challenge": "Trouver les moments forts dans un podcast de 1 h 44.",
   "work": [
    "Moments les plus forts choisis dans l'épisode",
@@ -493,7 +997,29 @@ window.PROJECTS = [
   "deliverable": "6 shorts verticaux à partir d'un seul épisode.",
   "posterAt": 42.6,
   "loopAt": 41,
-  "hasBefore": false,
+  "i18n": {
+   "en": {
+    "title": "From 4,500 to 19,000",
+    "challenge": "Find the strongest moments in a 1 h 44 podcast.",
+    "work": [
+     "Strongest moments picked from the episode",
+     "Vertical framing that follows whoever speaks",
+     "Hook, subtitles, music and sounds"
+    ],
+    "deliverable": "6 vertical shorts from a single episode."
+   },
+   "ar": {
+    "title": "من 4500 لـ 19000",
+    "challenge": "نلقاو أقوى اللحظات في بودكاست ساعة و 44 دقيقة.",
+    "work": [
+     "أقوى اللحظات مختارة من الحلقة",
+     "كادر عمودي يتبّع اللي يحكي",
+     "هوك، ترجمة، موسيقى و أصوات"
+    ],
+    "deliverable": "6 شورتس عموديين من حلقة وحدة."
+   }
+  },
+  "hasBefore": true,
   "dur": 60.4
  },
  {
@@ -506,8 +1032,16 @@ window.PROJECTS = [
   "person": "Ecom Podcast",
   "handle": "@the.ecompodcast",
   "language": "Darija",
-  "sync": false,
-  "hasBefore": false,
+  "sync": true,
+  "i18n": {
+   "en": {
+    "title": "The banana"
+   },
+   "ar": {
+    "title": "البنانة"
+   }
+  },
+  "hasBefore": true,
   "dur": 74.4
  },
  {
@@ -520,8 +1054,16 @@ window.PROJECTS = [
   "person": "Ecom Podcast",
   "handle": "@the.ecompodcast",
   "language": "Darija",
-  "sync": false,
-  "hasBefore": false,
+  "sync": true,
+  "i18n": {
+   "en": {
+    "title": "Goods from China"
+   },
+   "ar": {
+    "title": "سلعة من الصين"
+   }
+  },
+  "hasBefore": true,
   "dur": 77.2
  },
  {
@@ -534,8 +1076,16 @@ window.PROJECTS = [
   "person": "Ecom Podcast",
   "handle": "@the.ecompodcast",
   "language": "Darija",
-  "sync": false,
-  "hasBefore": false,
+  "sync": true,
+  "i18n": {
+   "en": {
+    "title": "One campaign"
+   },
+   "ar": {
+    "title": "كومبان وحدة"
+   }
+  },
+  "hasBefore": true,
   "dur": 80.1
  },
  {
@@ -548,8 +1098,16 @@ window.PROJECTS = [
   "person": "Ecom Podcast",
   "handle": "@the.ecompodcast",
   "language": "Darija",
-  "sync": false,
-  "hasBefore": false,
+  "sync": true,
+  "i18n": {
+   "en": {
+    "title": "90% is the creatives"
+   },
+   "ar": {
+    "title": "90% هي الكرياتيف"
+   }
+  },
+  "hasBefore": true,
   "dur": 71.2
  },
  {
@@ -562,8 +1120,384 @@ window.PROJECTS = [
   "person": "Ecom Podcast",
   "handle": "@the.ecompodcast",
   "language": "Darija",
-  "sync": false,
-  "hasBefore": false,
+  "sync": true,
+  "i18n": {
+   "en": {
+    "title": "Keep your head down"
+   },
+   "ar": {
+    "title": "طبّس راسك"
+   }
+  },
+  "hasBefore": true,
   "dur": 76.4
+ },
+ {
+  "id": "cumura-wi-tag",
+  "category": "Téléphonie & Tech",
+  "style": "Crystal Night",
+  "title": "Pub Wi-Tag",
+  "person": "Cumura",
+  "handle": "@_cumura._",
+  "language": "Darija",
+  "sync": true,
+  "challenge": "Un créateur gaming de 102 K abonnés présente un traceur Wi-Tag dans sa chambre : la pub devait passer sans casser son univers.",
+  "work": [
+   "Sa vraie chambre gardée, avec un étalonnage froid",
+   "Grands mots en arabe placés derrière lui",
+   "Cercles qui suivent le Wi-Tag dans sa main",
+   "Prix, livraison et code promo dans des cartes de verre sombre"
+  ],
+  "deliverable": "Reel sponsorisé de 3 min 49, publié sur sa page.",
+  "featured": false,
+  "posterAt": 43,
+  "i18n": {
+   "en": {
+    "title": "Wi-Tag ad",
+    "challenge": "A gaming creator with 102K followers presents a Wi-Tag tracker in his room: the ad had to land without breaking his world.",
+    "work": [
+     "His real room kept, with a cool grade",
+     "Big Arabic words placed behind him",
+     "Rings that follow the Wi-Tag in his hand",
+     "Price, delivery and promo code in dark glass cards"
+    ],
+    "deliverable": "A 3 min 49 sponsored reel, posted on his page."
+   },
+   "ar": {
+    "title": "إشهار Wi-Tag",
+    "challenge": "كريياتور جيمينغ عندو 102 ألف متابع يقدّم تراكر Wi-Tag في بيتو: الإشهار لازمو يتعدّى من غير ما يكسّر العالم متاعو.",
+    "work": [
+     "بيتو الحقيقي محفوظ، بألوان باردة",
+     "كلمات عربي كبار وراه",
+     "دواير تتبّع الـ Wi-Tag في يدّو",
+     "السوم، التوصيل و كود البرومو في كروت بلّار مظلم"
+    ],
+    "deliverable": "ريل مموّل 3 دقايق و 49 ثانية، منشور في صفحتو."
+   }
+  },
+  "hasBefore": true,
+  "dur": 229.3
+ },
+ {
+  "id": "expert-coaching-oussama",
+  "category": "Coaching & Gym",
+  "style": "Wall Type",
+  "title": "Interview à la salle",
+  "person": "Expert Coaching",
+  "handle": "expert-coaching.tn",
+  "language": "Darija + Français",
+  "sync": false,
+  "challenge": "Une interview de 2 min 26 filmée devant une salle de sport, avec un ancien élève devenu coach.",
+  "work": [
+   "Grands titres posés dans le mur, qui suivent la caméra",
+   "Mots qui passent derrière les personnes",
+   "Zoom sur la personne qui parle",
+   "Silences et plans sans voix resserrés"
+  ],
+  "deliverable": "Interview de 2 min 11, rythmée du début à la fin.",
+  "featured": false,
+  "posterAt": 8.2,
+  "i18n": {
+   "en": {
+    "title": "Interview at the gym",
+    "challenge": "A 2 min 26 interview filmed outside a gym, with a former student who became a coach.",
+    "work": [
+     "Big titles set into the wall, following the camera",
+     "Words that pass behind the people",
+     "Zoom on whoever speaks",
+     "Silences and voiceless shots tightened"
+    ],
+    "deliverable": "A 2 min 11 interview with pace from start to finish."
+   },
+   "ar": {
+    "title": "مقابلة في الصالة",
+    "challenge": "مقابلة 2 دقايق و 26 ثانية متصوّرة قدّام صالة رياضة، مع تلميذ قديم ولّى كوتش.",
+    "work": [
+     "عناوين كبار محطوطة في الحيط، تتبّع الكاميرا",
+     "كلمات تتعدّى ورا الناس",
+     "زوم على اللي يحكي",
+     "السكتات و اللقطات اللي بلا صوت مقصوصين"
+    ],
+    "deliverable": "مقابلة 2 دقايق و 11 ثانية، فيها ريتم من الأوّل للآخر."
+   }
+  },
+  "hasBefore": true,
+  "dur": 131.3
+ },
+ {
+  "id": "mouna-barouta",
+  "category": "Santé & Bien-être",
+  "style": "Noir Doré",
+  "title": "Santé mentale",
+  "person": "Mouna Barouta",
+  "handle": "@mouna_barouta",
+  "language": "Darija",
+  "sync": true,
+  "challenge": "Une coach de vie filmée au bord d'une piscine, qui voulait une vidéo très chic.",
+  "work": [
+   "Étalonnage vert profond, avec grain et vignette",
+   "Dessins dorés qui se tracent seuls sur un tableau",
+   "Titres dorés et petits sous-titres en serif",
+   "Musique au piano composée sur mesure"
+  ],
+  "deliverable": "Reel documentaire de 47 s, avec son logo à la fin.",
+  "featured": false,
+  "posterAt": 14.8,
+  "i18n": {
+   "en": {
+    "title": "Mental health",
+    "challenge": "A life coach filmed by a pool, who wanted a very chic video.",
+    "work": [
+     "Deep green grade with grain and vignette",
+     "Gold drawings that trace themselves on a board",
+     "Gold titles and small serif subtitles",
+     "Piano music composed to measure"
+    ],
+    "deliverable": "A 47 s documentary reel, with her logo at the end."
+   },
+   "ar": {
+    "title": "الصحة النفسية",
+    "challenge": "لايف كوتش متصوّرة حذا بيسين، و حبّت فيديو شيك برشا.",
+    "work": [
+     "ألوان خضراء غامقة مع غرين و فينيات",
+     "رسومات ذهبية ترسم روحها على سبّورة",
+     "عناوين ذهبية و ترجمة صغيرة بخط سيريف",
+     "موسيقى بيانو مكتوبة على القياس"
+    ],
+    "deliverable": "ريل وثائقي 47 ثانية، و اللوغو متاعها في الآخر."
+   }
+  },
+  "hasBefore": true,
+  "dur": 47.4
+ },
+ {
+  "id": "sami-essid-migraine",
+  "category": "Santé & Bien-être",
+  "style": "Crystal Clinic",
+  "title": "La migraine",
+  "person": "Sami Essid",
+  "handle": "@sami_essid__kinesitherapeute",
+  "language": "Darija + Français",
+  "sync": false,
+  "challenge": "Un kiné dont la vidéo était déjà montée ailleurs, avec sous-titres, stickers et dessins sur sa tête.",
+  "work": [
+   "Anciens éléments couverts par des scènes de verre",
+   "Termes médicaux en serif italique",
+   "Grands chiffres pour chaque étape",
+   "Silences coupés, 20 secondes gagnées"
+  ],
+  "deliverable": "Reel santé de 2 min 39.",
+  "featured": false,
+  "posterAt": 10,
+  "i18n": {
+   "en": {
+    "title": "Migraine",
+    "challenge": "A physiotherapist whose video had already been edited elsewhere, with subtitles, stickers and drawings on his head.",
+    "work": [
+     "Old elements covered by glass scenes",
+     "Medical terms in italic serif",
+     "Big numbers for each step",
+     "Silences cut, 20 seconds saved"
+    ],
+    "deliverable": "A 2 min 39 health reel."
+   },
+   "ar": {
+    "title": "الشقيقة",
+    "challenge": "كينيزيتيرابوت الفيديو متاعو ممنتج من قبل عند واحد آخر، فيه ترجمة، ستيكرز و رسومات على راسو.",
+    "work": [
+     "العناصر القديمة مغطية بمشاهد بلّار",
+     "الكلمات الطبية بخط سيريف مايل",
+     "أرقام كبار لكل مرحلة",
+     "السكتات مقصوصة، 20 ثانية ربحناهم"
+    ],
+    "deliverable": "ريل صحة 2 دقايق و 39 ثانية."
+   }
+  },
+  "hasBefore": true,
+  "dur": 159.3
+ },
+ {
+  "id": "psykolchay-confiance",
+  "category": "Santé & Bien-être",
+  "style": "Nuit Lime",
+  "title": "La confiance en soi",
+  "person": "Psykolchay",
+  "handle": "@psykolchay_by_mohamed_salah",
+  "language": "Darija",
+  "sync": false,
+  "challenge": "Un psy filmé dans une pièce claire, avec sous-titres incrustés, qui voulait un montage calme et chic.",
+  "work": [
+   "Pièce assombrie autour de lui, comme un studio",
+   "Une seule idée à l'écran à la fois, en vert citron",
+   "Étapes 1, 2, 3 avec de grands chiffres",
+   "Piano doux sous la voix"
+  ],
+  "deliverable": "Reel de 81 s, calme du début à la fin.",
+  "featured": false,
+  "posterAt": 76.3,
+  "i18n": {
+   "en": {
+    "title": "Self-confidence",
+    "challenge": "A psychologist filmed in a bright room, with burned subtitles, who wanted a calm and chic edit.",
+    "work": [
+     "Room darkened around him, like a studio",
+     "One idea on screen at a time, in lime green",
+     "Steps 1, 2, 3 with big numbers",
+     "Soft piano under the voice"
+    ],
+    "deliverable": "An 81 s reel, calm from start to finish."
+   },
+   "ar": {
+    "title": "الثقة في روحك",
+    "challenge": "بسيكولوغ متصوّر في بيت مضوّية، فيه ترجمة محروقة، و حبّ مونتاج هادي و شيك.",
+    "work": [
+     "البيت مظلّمة حواليه كيف الستوديو",
+     "فكرة وحدة على الشاشة في كل مرّة، بالأخضر الليموني",
+     "مراحل 1، 2، 3 بأرقام كبار",
+     "بيانو هادي تحت الصوت"
+    ],
+    "deliverable": "ريل 81 ثانية، هادي من الأوّل للآخر."
+   }
+  },
+  "hasBefore": true,
+  "dur": 81.4
+ },
+ {
+  "id": "taieb-terrain",
+  "category": "Immobilier",
+  "style": "Estate Kinetic",
+  "title": "Terrain à Hammamet",
+  "person": "Taieb Louhichi",
+  "handle": "@taieb.louhichi",
+  "language": "Darija",
+  "sync": false,
+  "challenge": "Une visite de terrains de 5 min 32 avec beaucoup de vent : il fallait une version courte qui vend.",
+  "work": [
+   "Grands mots plantés dans le ciel, derrière lui et les arbres",
+   "Carte de la Tunisie et contour des terrains dessinés au sol",
+   "Vent retiré de la voix",
+   "Prix et comparaison en cartes"
+  ],
+  "deliverable": "Démo de 66 s tirée d'une vidéo de 5 min 32.",
+  "featured": false,
+  "posterAt": 4.1,
+  "i18n": {
+   "en": {
+    "title": "Land in Hammamet",
+    "challenge": "A 5 min 32 tour of plots with a lot of wind: it needed a short version that sells.",
+    "work": [
+     "Big words planted in the sky, behind him and the trees",
+     "Map of Tunisia and plot outlines drawn on the ground",
+     "Wind removed from the voice",
+     "Prices and comparison in cards"
+    ],
+    "deliverable": "A 66 s demo cut from a 5 min 32 video."
+   },
+   "ar": {
+    "title": "أرض في الحمامات",
+    "challenge": "زيارة أراضي 5 دقايق و 32 ثانية فيها برشا ريح: لازمها نسخة قصيرة تبيع.",
+    "work": [
+     "كلمات كبار مزروعة في السماء، ورا راسو و الشجر",
+     "خريطة تونس و حدود الأراضي مرسومة على الأرض",
+     "الريح منحّى من الصوت",
+     "الأسوام و المقارنة في كروت"
+    ],
+    "deliverable": "ديمو 66 ثانية من فيديو 5 دقايق و 32 ثانية."
+   }
+  },
+  "hasBefore": true,
+  "dur": 66.3
+ },
+ {
+  "id": "tunidar-duplex",
+  "category": "Immobilier",
+  "style": "Estate Kinetic",
+  "title": "Duplex à Sahloul",
+  "person": "TUNIDAR",
+  "handle": "@tunidar.immobilier",
+  "language": "Darija + Français",
+  "sync": true,
+  "challenge": "La visite d'un duplex filmée à l'intérieur, avec sous-titres incrustés.",
+  "work": [
+   "Mots en 3D posés sur les murs, qui suivent la caméra",
+   "Couleurs reprises du logo de l'agence",
+   "Récap du bien sur les derniers plans",
+   "Fin avec logo, numéro et site"
+  ],
+  "deliverable": "Visite de 55 s prête à poster.",
+  "featured": false,
+  "posterAt": 10.3,
+  "i18n": {
+   "en": {
+    "title": "Duplex in Sahloul",
+    "challenge": "An indoor tour of a duplex, with burned subtitles.",
+    "work": [
+     "3D words set on the walls, following the camera",
+     "Colours taken from the agency's logo",
+     "Property recap over the last shots",
+     "Ends with logo, number and website"
+    ],
+    "deliverable": "A 55 s tour ready to post."
+   },
+   "ar": {
+    "title": "دوبلكس في سهلول",
+    "challenge": "زيارة دوبلكس متصوّرة من الداخل، فيها ترجمة محروقة.",
+    "work": [
+     "كلمات 3D محطوطة على الحيوط، تتبّع الكاميرا",
+     "الألوان مأخوذة من لوغو الوكالة",
+     "ملخّص العقار على آخر اللقطات",
+     "النهاية باللوغو، النومرو و السيت"
+    ],
+    "deliverable": "زيارة 55 ثانية حاضرة للنشر."
+   }
+  },
+  "hasBefore": true,
+  "dur": 54.7
+ },
+ {
+  "id": "msi-edgemesa",
+  "category": "Téléphonie & Tech",
+  "style": "Crystal Night",
+  "title": "Review MSI EdgeMesa",
+  "person": "Review tech",
+  "handle": "",
+  "language": "Darija",
+  "sync": false,
+  "challenge": "Une review de 54 s, filmée très près de l'objectif, avec des stickers incrustés.",
+  "work": [
+   "Cartes de verre sombre posées sur les anciens stickers",
+   "Prix et comparaison des deux machines",
+   "Grands mots derrière la tête",
+   "Sous-titres avec les noms techniques"
+  ],
+  "deliverable": "Review de 58 s.",
+  "featured": false,
+  "posterAt": 10.8,
+  "i18n": {
+   "en": {
+    "title": "MSI EdgeMesa review",
+    "challenge": "A 54 s review filmed very close to the lens, with burned stickers.",
+    "work": [
+     "Dark glass cards placed over the old stickers",
+     "Price and comparison of the two machines",
+     "Big words behind the head",
+     "Subtitles with the technical names"
+    ],
+    "deliverable": "A 58 s review."
+   },
+   "ar": {
+    "title": "ريفيو MSI EdgeMesa",
+    "challenge": "ريفيو 54 ثانية متصوّر قريب برشا من الكاميرا، فيه ستيكرز محروقين.",
+    "work": [
+     "كروت بلّار مظلم فوق الستيكرز القدم",
+     "السوم و المقارنة بين الزوز ماكينات",
+     "كلمات كبار ورا الراس",
+     "ترجمة فيها الأسامي التقنية"
+    ],
+    "deliverable": "ريفيو 58 ثانية."
+   }
+  },
+  "hasBefore": true,
+  "dur": 57.6
  }
 ];

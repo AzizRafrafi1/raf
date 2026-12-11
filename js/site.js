@@ -46,10 +46,10 @@
 
   // ---------- hero wall ----------
   const WALL = [
-    ["fadi-mhorse", "jamal-epaules", "tarek-omra-offre", "amira-thermometre"],
-    ["chahir-produit-gagnant", "dhia-recovery-pulse", "vallena-lookbook", "muscle-nutrition-shilajit"],
-    ["khalil-dos", "samir-leg-curls", "ecom-podcast-1", "sabrutality-isolation"],
-    ["nader-melon", "assil-fashion", "fadi-iphone-duo", "chahir-produit-gagnant"],
+    ["fadi-mhorse", "cumura-wi-tag", "tarek-omra-offre", "amira-thermometre"],
+    ["chahir-produit-gagnant", "tunidar-duplex", "vallena-lookbook", "psykolchay-confiance"],
+    ["taieb-terrain", "samir-leg-curls", "ecom-podcast-1", "mouna-barouta"],
+    ["sami-essid-migraine", "assil-fashion", "fadi-iphone-duo", "expert-coaching-oussama"],
   ];
   const wall = $("#wall");
   wall.innerHTML = WALL.map((col) => `<div class="wall__col">${col.map((id) => `<div class="wall__tile">${loop(id)}</div>`).join("")}</div>`).join("");
@@ -89,7 +89,7 @@
   const who = (p) => `<p class="case__who">${esc(p.person)}${p.handle ? ` · ${esc(p.handle)}` : ""}</p>`;
 
   // ---------- before / after ----------
-  const CMP = [...P.filter((p) => p.group === "ecom-podcast" && p.hasBefore).map((p) => p.id), "amira-thermometre", "jamal-epaules", "fadi-mhorse", "chahir-produit-gagnant", "samir-leg-curls"];
+  const CMP = [...P.filter((p) => p.group === "ecom-podcast" && p.hasBefore).map((p) => p.id), "amira-thermometre", "fadi-mhorse", "chahir-produit-gagnant", "samir-leg-curls", "tunidar-duplex"];
   const tabName = (p) => (p.group ? `${T("cmp.podcast", "Podcast")} ${p.id.split("-").pop()}` : p.person);
   const cmpText = (p) => `<h3 class="case__title">${esc(title(p))}</h3>${who(p)}${pills(p)}${blocks(lead(p))}`;
   const before = $("#cmpBefore"), after = $("#cmpAfter"), device = $("#cmpDevice"), range = $("#cmpRange");
@@ -123,10 +123,10 @@
 
   // ---------- styles ----------
   const STYLES = [
-    { name: "CRYSTAL GLASS", id: "jamal-epaules", bg: "#E9EDF7", fg: "#14161F", ac: "#3B5BFF", txt: "Un univers clair en verre, avec des cartes flottantes et des sous-titres mot à mot. Le visage reste au centre.", who: "Coachs, experts, e-commerce" },
+    { name: "CRYSTAL GLASS", id: "samir-leg-curls", bg: "#E9EDF7", fg: "#14161F", ac: "#3B5BFF", txt: "Un univers clair en verre, avec des cartes flottantes et des sous-titres mot à mot. Le visage reste au centre.", who: "Coachs, experts, e-commerce" },
     { name: "VIOLET EDITORIAL", id: "chahir-produit-gagnant", bg: "#761CA9", fg: "#FFFFFF", ac: "#F6F1E4", txt: "L'esprit d'un magazine en mouvement, avec du serif italique, des mots géants et des objets qui entrent dans le cadre.", who: "Podcasts, business, personal brand" },
     { name: "SLATE TECH", id: "fadi-mhorse", bg: "#1B2126", fg: "#F2F6F7", ac: "#22D3B6", txt: "Un studio sombre et un seul accent de couleur. Chaque caractéristique du produit se voit à l'écran.", who: "Téléphones, gadgets, boutiques tech" },
-    { name: "RECOVERY PULSE", id: "dhia-recovery-pulse", bg: "#16082B", fg: "#FFFFFF", ac: "#FF3DAE", txt: "Duotone néon, chiffres géants et accroches fortes pour les contenus de sport.", who: "Sport, salles, énergie" },
+    { name: "ESTATE KINETIC", id: "taieb-terrain", bg: "#101A12", fg: "#FFFFFF", ac: "#C8F04A", txt: "De grands mots plantés dans le ciel et sur les murs, derrière les personnes. Fait pour les terrains et les maisons.", who: "Immobilier, terrains, agences" },
     { name: "STUDIO LOOKBOOK", id: "vallena-lookbook", bg: "#D9D6D0", fg: "#121212", ac: "#121212", txt: "Le vêtement porté, le décor qui change, et la marque qui arrive à la fin.", who: "Mode et marques de vêtements" },
     { name: "PUB SPONSORISÉE", id: "tarek-omra-offre", bg: "#0E2A26", fg: "#FFFFFF", ac: "#E8C15A", txt: "La personne en grand, l'offre et les prix à l'écran. La vidéo mène droit à la réservation.", who: "Agences, services, boutiques" },
     { name: "PODCAST SHORTS", id: "ecom-podcast-1", bg: "#14100C", fg: "#FFF7EC", ac: "#FFB21F", txt: "Les meilleurs moments d'un long épisode, cadrés sur la personne qui parle.", who: "Podcasts et interviews" },

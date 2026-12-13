@@ -257,6 +257,65 @@
   $("#toolsBlock").hidden = !tools.length;
   $("#tools").innerHTML = tools.map((t) => `<li class="tool" style="--tb:${t.bg};--tf:${t.fg}"><span class="tool__ico" aria-hidden="true">${esc(t.short)}</span><span class="tool__txt"><b>${esc(t.name)}</b><em>${esc(T(`tool.${t.role}`, t.role))}</em></span></li>`).join("");
 
+  // ---------- client reviews: voice notes ----------
+  const REV = window.REVIEWS || [];
+  $("#avis").hidden = !REV.length;
+  const PLAY = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>';
+  const PAUSE = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>';
+  const tx = (o) => (o && (o[lang] || o.fr)) || "";
+  $("#avisList").innerHTML = REV.map((r, i) => `<article class="voice" data-n="${i}">
+      <div class="voice__bar">
+        <button class="voice__play" type="button" aria-label="${esc(T("avis.play", "Écouter"))}">${PLAY}</button>
+        <div class="voice__wave" role="slider" aria-label="${esc(T("avis.seek", "Position"))}" aria-valuemin="0" aria-valuemax="${r.dur}" aria-valuenow="0" tabindex="0">${r.peaks.map((h) => `<i style="--h:${h}"></i>`).join("")}</div>
+        <span class="voice__time">${mmss(r.dur)}</span>
+      </div>
+      ${tx(r.quote) ? `<blockquote class="voice__quote">${esc(tx(r.quote))}</blockquote>` : ""}
+      <p class="voice__who"><b>${esc(r.name)}</b>${tx(r.who) ? `<em>${esc(tx(r.who))}</em>` : ""}</p>
+    </article>`).join("");
+  const voices = $$(".voice").map((card) => {
+    const r = REV[card.dataset.n], btn = $(".voice__play", card), wave = $(".voice__wave", card), time = $(".voice__time", card);
+    const bars = $$("i", wave);
+    let a = null;
+    const paint = () => {
+      const t = a ? a.currentTime : 0, p = t / r.dur, lit = Math.round(p * bars.length);
+      bars.forEach((b, k) => b.classList.toggle("on", k < lit));
+      time.textContent = a && (t > 0 || !a.paused) ? mmss(t) : mmss(r.dur);
+      wave.setAttribute("aria-valuenow", t.toFixed(1));
+    };
+    const set = (playing) => {
+      card.classList.toggle("is-playing", playing);
+      btn.innerHTML = playing ? PAUSE : PLAY;
+      btn.setAttribute("aria-label", playing ? T("avis.pause", "Pause") : T("avis.play", "Écouter"));
+    };
+    const audio = () => {
+      if (a) return a;
+      a = new Audio(url("reviews", `${r.id}.m4a`));
+      a.preload = "auto";
+      a.addEventListener("timeupdate", paint);
+      a.addEventListener("play", () => { voices.forEach((v) => v !== api && v.stop()); set(true); });
+      a.addEventListener("pause", () => set(false));
+      a.addEventListener("ended", () => { a.currentTime = 0; set(false); paint(); });
+      return a;
+    };
+    const api = { stop: () => a && !a.paused && a.pause() };
+    btn.addEventListener("click", () => { const el = audio(); el.paused ? el.play().catch(() => {}) : el.pause(); });
+    const seek = (x) => {
+      const box = wave.getBoundingClientRect();
+      let p = Math.min(1, Math.max(0, (x - box.left) / box.width));
+      if (rtl) p = 1 - p;
+      const el = audio(); el.currentTime = p * r.dur; paint();
+      if (el.paused) el.play().catch(() => {});
+    };
+    wave.addEventListener("click", (e) => seek(e.clientX));
+    wave.addEventListener("keydown", (e) => {
+      const step = { ArrowRight: 2, ArrowLeft: -2 }[e.key];
+      if (!step) return;
+      e.preventDefault();
+      const el = audio(); el.currentTime = Math.min(r.dur, Math.max(0, el.currentTime + (rtl ? -step : step))); paint();
+    });
+    return api;
+  });
+
   // ---------- offers ----------
   const OFFERS = [
     { id: "pub", for: "E-commerce", name: "PUB QUI VEND", top: true, items: ["1 pub produit jusqu'à 60 s", "3 débuts différents à tester", "Bénéfices montrés comme des preuves", "Appel à la commande clair"] },

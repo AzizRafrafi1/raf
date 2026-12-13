@@ -1,6 +1,6 @@
 // Everything the owner of the site changes by hand lives here.
 window.SITE = {
-  brand: "RAF Montages Vidéo",      // nom affiché sur le site
+  brand: "Rafa Edits",      // nom affiché sur le site
   role: "Production & édition pro",
   whatsapp: "21654258858",          // numéro complet sans + ni espaces
   phone: "+216 54 258 858",         // numéro affiché

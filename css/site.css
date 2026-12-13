@@ -51,6 +51,8 @@ section[id] { scroll-margin-top: 64px; }
   background: rgba(11, 11, 15, .88); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
 .top__brand { flex: none; }
 .top__brand img { height: 38px; width: auto; }
+/* "RAFA EDITS" needs 182 px: on narrow phones keep only the round emblem (the left 38 px of the same file) */
+@media (max-width: 479px) { .top__brand img { width: 38px; object-fit: cover; object-position: left center; } }
 .top__nav { display: none; gap: 26px; margin-inline-start: auto; font: 500 13px/1 var(--mono); }
 .top__nav a { text-decoration: none; color: var(--mute); }
 .top__nav a:hover { color: var(--paper); }
@@ -249,6 +251,32 @@ section[id] { scroll-margin-top: 64px; }
   .tl__head { display: block; position: absolute; left: 0; top: 0; bottom: 0; width: 2px; background: var(--hot); z-index: 2; }
   .tl__head::before { content: ""; position: absolute; left: -7px; top: 0; border: 8px solid transparent; border-top-color: var(--hot); }
 }
+
+/* reviews: voice notes */
+.avis { padding: clamp(72px, 10vw, 130px) 0 0; }
+.avis[hidden] { display: none; }
+.avis__grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+@media (min-width: 760px) { .avis__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1180px) { .avis__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.voice { display: flex; flex-direction: column; gap: 16px; padding: 18px; background: var(--ink-3); border: 1px solid var(--line); transition: border-color .2s; }
+.voice.is-playing { border-color: var(--hot); }
+.voice__bar { display: flex; align-items: center; gap: 14px; }
+.voice__play { flex: none; display: grid; place-items: center; width: 54px; height: 54px; border-radius: 50%; border: 0; background: var(--hot); color: var(--ink); cursor: pointer; }
+.voice__play svg { width: 24px; height: 24px; }
+.voice__play:focus-visible, .voice__wave:focus-visible { outline: 2px solid var(--paper); outline-offset: 3px; }
+.voice__wave { flex: 1; min-width: 0; height: 44px; display: flex; align-items: center; gap: 2px; cursor: pointer; touch-action: manipulation; }
+.voice__wave i { flex: 1; min-width: 2px; height: calc(var(--h) * 100%); border-radius: 2px; background: rgba(244, 241, 234, .28); transition: background .12s; }
+.voice__wave i.on { background: var(--hot); }
+.voice__time { flex: none; min-width: 4ch; font: 600 13px/1 var(--mono); color: var(--mute); text-align: end; font-variant-numeric: tabular-nums; }
+.voice__quote { font: 500 17px/1.45 var(--text); color: var(--paper); }
+.voice__quote::before { content: "« "; color: var(--hot); }
+.voice__quote::after { content: " »"; color: var(--hot); }
+.voice__who { margin-top: auto; font: 600 13px/1.4 var(--mono); text-transform: uppercase; letter-spacing: .03em; }
+.voice__who b { color: var(--paper); font-weight: 700; }
+.voice__who em { font-style: normal; color: var(--mute); }
+.voice__who em::before { content: " · "; }
+[dir="rtl"] .voice__quote::before { content: "« "; }
+[dir="rtl"] .voice__time { direction: ltr; unicode-bidi: isolate; }
 
 /* offers */
 .offers { padding: clamp(72px, 10vw, 130px) 0; }

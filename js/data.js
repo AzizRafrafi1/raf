@@ -189,282 +189,50 @@ window.PROJECTS = [
   "dur": 31.8
  },
  {
-  "id": "samir-leg-curls",
-  "featured": true,
-  "category": "Coaching & Gym",
-  "style": "Crystal Glass",
-  "title": "Leg curls before squats",
-  "person": "Samir X.",
-  "handle": "@samirxhao",
-  "language": "Anglais",
-  "sync": true,
-  "challenge": "Un reel anglais déjà monté, rempli de sous-titres, schémas et faux profil Instagram.",
-  "work": [
-   "Anciens éléments couverts, décor nettoyé derrière le coach",
-   "Schémas d'anatomie refaits en verre",
-   "Wordmark THE SAMIR EFFECT reconstruit",
-   "Voix seule, son sur chaque élément"
-  ],
-  "deliverable": "Reel éducatif de 54 s, prêt pour un public international.",
-  "posterAt": 16.4,
-  "loopAt": 15,
-  "i18n": {
-   "en": {
-    "title": "Leg curls before squats",
-    "challenge": "An English reel already edited, full of subtitles, diagrams and a fake Instagram profile.",
-    "work": [
-     "Old elements covered, background cleaned behind the coach",
-     "Anatomy diagrams redone in glass",
-     "THE SAMIR EFFECT wordmark rebuilt",
-     "Voice alone, a sound on every element"
-    ],
-    "deliverable": "A 54 s educational reel, ready for an international audience."
-   },
-   "ar": {
-    "title": "Leg curls قبل السكوات",
-    "challenge": "ريل بالإنجليزي ممنتج من قبل، معبّي بالترجمة، الرسومات و بروفيل إنستغرام مزيّف.",
-    "work": [
-     "العناصر القديمة مغطية، و الخلفية منظفة ورا الكوتش",
-     "رسومات التشريح معاودة بالبلّار",
-     "اللوغو THE SAMIR EFFECT معاود من جديد",
-     "الصوت وحدو، و صوت على كل عنصر"
-    ],
-    "deliverable": "ريل تعليمي 54 ثانية، حاضر لجمهور عالمي."
-   }
-  },
-  "hasBefore": true,
-  "dur": 53.5
- },
- {
-  "id": "fadi-iphone-duo",
-  "featured": false,
-  "category": "Téléphonie & Tech",
-  "style": "Crystal Glass",
-  "title": "iPhone Duo pliable",
-  "person": "Fadi GSM",
-  "handle": "@gsm_fadi",
+  "id": "taieb-terrain",
+  "category": "Immobilier",
+  "style": "Estate Kinetic",
+  "title": "Terrain à Hammamet",
+  "person": "Taieb Louhichi",
+  "handle": "@taieb.louhichi",
   "language": "Darija",
-  "sync": true,
-  "challenge": "Une prise en main de téléphone avec musique d'origine : c'est le produit qui devait rester le sujet.",
+  "sync": false,
+  "challenge": "Une visite de terrains de 5 min 32 avec beaucoup de vent : il fallait une version courte qui vend.",
   "work": [
-   "Vidéo du téléphone gardée vivante dans des cartes de verre",
-   "Voix isolée et musique légère composée",
-   "Sound design calé sur chaque élément",
-   "Page de la boutique en héros à la fin"
+   "Grands mots plantés dans le ciel, derrière lui et les arbres",
+   "Carte de la Tunisie et contour des terrains dessinés au sol",
+   "Vent retiré de la voix",
+   "Prix et comparaison en cartes"
   ],
-  "deliverable": "Reel produit de 66 s.",
-  "posterAt": 33,
-  "loopAt": 32,
-  "i18n": {
-   "en": {
-    "title": "Foldable iPhone Duo",
-    "challenge": "A hands-on of a phone with its original music: the product had to stay the subject.",
-    "work": [
-     "Phone footage kept alive inside glass cards",
-     "Voice separated and light music composed",
-     "Sound design timed to every element",
-     "The shop's page as the hero at the end"
-    ],
-    "deliverable": "A 66 s product reel."
-   },
-   "ar": {
-    "title": "iPhone Duo الطوّاي",
-    "challenge": "تجربة تليفون بالموسيقى الأصلية متاعها: المنتوج لازم يقعد هو الموضوع.",
-    "work": [
-     "فيديو التليفون يقعد حيّ داخل كروت بلّار",
-     "الصوت مفصول و موسيقى خفيفة مكتوبة",
-     "ساوند ديزاين مركّب على كل عنصر",
-     "صفحة الحانوت هي البطلة في الآخر"
-    ],
-    "deliverable": "ريل منتوج 66 ثانية."
-   }
-  },
-  "hasBefore": true,
-  "dur": 65.7
- },
- {
-  "id": "assil-fashion",
+  "deliverable": "Démo de 66 s tirée d'une vidéo de 5 min 32.",
   "featured": false,
-  "category": "Mode",
-  "style": "Crystal Glass",
-  "title": "Comment bien s'habiller",
-  "person": "Assil",
-  "handle": "@assil_d02",
-  "language": "Darija",
-  "sync": true,
-  "challenge": "Des conseils mode avec stickers incrustés, et un visage qui devait rester plus grand que les effets.",
-  "work": [
-   "Stickers effacés de l'image",
-   "Vêtements illustrés par des cartes comparatives",
-   "Voix nettoyée et musique",
-   "Logo et page Instagram en fin de vidéo"
-  ],
-  "deliverable": "Reel de 28 s.",
-  "posterAt": 17,
-  "loopAt": 15.5,
+  "posterAt": 4.1,
   "i18n": {
    "en": {
-    "title": "How to dress well",
-    "challenge": "Fashion tips with burned stickers, and a face that had to stay bigger than the effects.",
+    "title": "Land in Hammamet",
+    "challenge": "A 5 min 32 tour of plots with a lot of wind: it needed a short version that sells.",
     "work": [
-     "Stickers removed from the image",
-     "Clothes illustrated with comparison cards",
-     "Voice cleaned and music",
-     "Logo and Instagram page at the end"
+     "Big words planted in the sky, behind him and the trees",
+     "Map of Tunisia and plot outlines drawn on the ground",
+     "Wind removed from the voice",
+     "Prices and comparison in cards"
     ],
-    "deliverable": "A 28 s reel."
+    "deliverable": "A 66 s demo cut from a 5 min 32 video."
    },
    "ar": {
-    "title": "كيفاش تلبس مليح",
-    "challenge": "نصايح موضة فيها ستيكرز محروقة، و الوجه لازم يقعد أكبر من الإفكتات.",
+    "title": "أرض في الحمامات",
+    "challenge": "زيارة أراضي 5 دقايق و 32 ثانية فيها برشا ريح: لازمها نسخة قصيرة تبيع.",
     "work": [
-     "الستيكرز مفسوخة من الصورة",
-     "الحوايج مفسّرة بكروت مقارنة",
-     "صوت منظّف و موسيقى",
-     "اللوغو و صفحة الإنستغرام في الآخر"
+     "كلمات كبار مزروعة في السماء، ورا راسو و الشجر",
+     "خريطة تونس و حدود الأراضي مرسومة على الأرض",
+     "الريح منحّى من الصوت",
+     "الأسوام و المقارنة في كروت"
     ],
-    "deliverable": "ريل 28 ثانية."
+    "deliverable": "ديمو 66 ثانية من فيديو 5 دقايق و 32 ثانية."
    }
   },
   "hasBefore": true,
-  "dur": 27.6
- },
- {
-  "id": "tarek-omra-guide",
-  "featured": false,
-  "category": "Voyage & Omra",
-  "style": "Crystal Glass",
-  "title": "Guide Omra",
-  "person": "Tarek Ouerghi",
-  "handle": "@tarek_guide_omra",
-  "language": "Darija",
-  "sync": true,
-  "challenge": "Un face caméra de 71 s au bureau, avec sous-titres incrustés, sur un sujet qui demande du respect.",
-  "work": [
-   "Cartes qui cachent les sous-titres d'origine",
-   "Images à la place du bureau",
-   "Ambiance sans musique, adaptée à l'Omra",
-   "Page et numéro à la fin"
-  ],
-  "deliverable": "Reel d'information.",
-  "i18n": {
-   "en": {
-    "title": "Umrah guide",
-    "challenge": "A 71 s talk to camera at the office, with burned subtitles, on a subject that calls for respect.",
-    "work": [
-     "Cards that hide the original subtitles",
-     "Images instead of the office",
-     "A music-free ambience that suits Umrah",
-     "Page and number at the end"
-    ],
-    "deliverable": "An information reel."
-   },
-   "ar": {
-    "title": "دليل العمرة",
-    "challenge": "حديث 71 ثانية قدّام الكاميرا في المكتب، فيه ترجمة محروقة، على موضوع يستحقّ الاحترام.",
-    "work": [
-     "كروت تغطّي الترجمة الأصلية",
-     "تصاور في بلاصة المكتب",
-     "جو هادي بلا موسيقى يمشي مع العمرة",
-     "الصفحة و النومرو في الآخر"
-    ],
-    "deliverable": "ريل معلومات."
-   }
-  },
-  "hasBefore": true,
-  "dur": 71.4
- },
- {
-  "id": "tarek-ischios",
-  "featured": false,
-  "category": "Coaching & Gym",
-  "style": "Crystal Glass",
-  "title": "Les ischio-jambiers",
-  "person": "Tarek Ouerghi",
-  "handle": "@trainer_tarek_ouerghi",
-  "language": "Darija + Français",
-  "sync": true,
-  "challenge": "Une vidéo déjà montée : les anciens sous-titres et cartes devaient disparaître.",
-  "work": [
-   "Sous-titres d'origine couverts par une barre de verre",
-   "Nouvelles cartes d'anatomie",
-   "Sons et musique",
-   "Logo et Instagram à la fin"
-  ],
-  "deliverable": "Reel de 44 s.",
-  "posterAt": 2.3,
-  "i18n": {
-   "en": {
-    "title": "The hamstrings",
-    "challenge": "An already edited video: the old subtitles and cards had to disappear.",
-    "work": [
-     "Original subtitles covered by a glass bar",
-     "New anatomy cards",
-     "Sounds and music",
-     "Logo and Instagram at the end"
-    ],
-    "deliverable": "A 44 s reel."
-   },
-   "ar": {
-    "title": "عضلات الفخذ الخلفية",
-    "challenge": "فيديو ممنتج من قبل: الترجمة و الكروت القديمة لازمهم يختفيو.",
-    "work": [
-     "الترجمة الأصلية مغطية ببارة بلّار",
-     "كروت تشريح جديدة",
-     "أصوات و موسيقى",
-     "اللوغو و الإنستغرام في الآخر"
-    ],
-    "deliverable": "ريل 44 ثانية."
-   }
-  },
-  "hasBefore": true,
-  "dur": 46.4
- },
- {
-  "id": "nader-recette-2",
-  "featured": false,
-  "category": "Food",
-  "style": "Crystal Glass",
-  "title": "Recette en voix off",
-  "person": "Nader Khlif",
-  "handle": "@nader_khlif",
-  "language": "Darija",
-  "sync": true,
-  "challenge": "Une voix off sur des images de cuisine : la nourriture restait le sujet.",
-  "work": [
-   "Images de cuisine mises en valeur",
-   "Cartes d'ingrédients et d'étapes",
-   "Voix d'origine conservée",
-   "Sons et musique"
-  ],
-  "deliverable": "Reel recette.",
-  "posterAt": 9.5,
-  "i18n": {
-   "en": {
-    "title": "Voice-over recipe",
-    "challenge": "A voice-over on cooking footage: the food stayed the subject.",
-    "work": [
-     "Cooking shots enhanced",
-     "Ingredient and step cards",
-     "Original voice kept",
-     "Sounds and music"
-    ],
-    "deliverable": "A recipe reel."
-   },
-   "ar": {
-    "title": "وصفة بصوت فوق التصاور",
-    "challenge": "صوت فوق لقطات طياب: الماكلة قعدت هي الموضوع.",
-    "work": [
-     "لقطات الطياب مبرّزة",
-     "كروت المكوّنات و المراحل",
-     "الصوت الأصلي محفوظ",
-     "أصوات و موسيقى"
-    ],
-    "deliverable": "ريل وصفة."
-   }
-  },
-  "hasBefore": true,
-  "dur": 38
+  "dur": 66.3
  },
  {
   "id": "vallena-lookbook",
@@ -512,6 +280,52 @@ window.PROJECTS = [
   },
   "hasBefore": true,
   "dur": 52.1
+ },
+ {
+  "id": "mouna-barouta",
+  "category": "Santé & Bien-être",
+  "style": "Noir Doré",
+  "title": "Santé mentale",
+  "person": "Mouna Barouta",
+  "handle": "@mouna_barouta",
+  "language": "Darija",
+  "sync": true,
+  "challenge": "Une coach de vie filmée au bord d'une piscine, qui voulait une vidéo très chic.",
+  "work": [
+   "Étalonnage vert profond, avec grain et vignette",
+   "Dessins dorés qui se tracent seuls sur un tableau",
+   "Titres dorés et petits sous-titres en serif",
+   "Musique au piano composée sur mesure"
+  ],
+  "deliverable": "Reel documentaire de 47 s, avec son logo à la fin.",
+  "featured": false,
+  "posterAt": 14.8,
+  "i18n": {
+   "en": {
+    "title": "Mental health",
+    "challenge": "A life coach filmed by a pool, who wanted a very chic video.",
+    "work": [
+     "Deep green grade with grain and vignette",
+     "Gold drawings that trace themselves on a board",
+     "Gold titles and small serif subtitles",
+     "Piano music composed to measure"
+    ],
+    "deliverable": "A 47 s documentary reel, with her logo at the end."
+   },
+   "ar": {
+    "title": "الصحة النفسية",
+    "challenge": "لايف كوتش متصوّرة حذا بيسين، و حبّت فيديو شيك برشا.",
+    "work": [
+     "ألوان خضراء غامقة مع غرين و فينيات",
+     "رسومات ذهبية ترسم روحها على سبّورة",
+     "عناوين ذهبية و ترجمة صغيرة بخط سيريف",
+     "موسيقى بيانو مكتوبة على القياس"
+    ],
+    "deliverable": "ريل وثائقي 47 ثانية، و اللوغو متاعها في الآخر."
+   }
+  },
+  "hasBefore": true,
+  "dur": 47.4
  },
  {
   "id": "ecom-podcast-1",
@@ -715,96 +529,51 @@ window.PROJECTS = [
   "dur": 229.3
  },
  {
-  "id": "expert-coaching-oussama",
+  "id": "samir-leg-curls",
+  "featured": true,
   "category": "Coaching & Gym",
-  "style": "Wall Type",
-  "title": "Interview à la salle",
-  "person": "Expert Coaching",
-  "handle": "expert-coaching.tn",
-  "language": "Darija + Français",
-  "sync": false,
-  "challenge": "Une interview de 2 min 26 filmée devant une salle de sport, avec un ancien élève devenu coach.",
-  "work": [
-   "Grands titres posés dans le mur, qui suivent la caméra",
-   "Mots qui passent derrière les personnes",
-   "Zoom sur la personne qui parle",
-   "Silences et plans sans voix resserrés"
-  ],
-  "deliverable": "Interview de 2 min 11, rythmée du début à la fin.",
-  "featured": false,
-  "posterAt": 8.2,
-  "i18n": {
-   "en": {
-    "title": "Interview at the gym",
-    "challenge": "A 2 min 26 interview filmed outside a gym, with a former student who became a coach.",
-    "work": [
-     "Big titles set into the wall, following the camera",
-     "Words that pass behind the people",
-     "Zoom on whoever speaks",
-     "Silences and voiceless shots tightened"
-    ],
-    "deliverable": "A 2 min 11 interview with pace from start to finish."
-   },
-   "ar": {
-    "title": "مقابلة في الصالة",
-    "challenge": "مقابلة 2 دقايق و 26 ثانية متصوّرة قدّام صالة رياضة، مع تلميذ قديم ولّى كوتش.",
-    "work": [
-     "عناوين كبار محطوطة في الحيط، تتبّع الكاميرا",
-     "كلمات تتعدّى ورا الناس",
-     "زوم على اللي يحكي",
-     "السكتات و اللقطات اللي بلا صوت مقصوصين"
-    ],
-    "deliverable": "مقابلة 2 دقايق و 11 ثانية، فيها ريتم من الأوّل للآخر."
-   }
-  },
-  "hasBefore": true,
-  "dur": 131.3
- },
- {
-  "id": "mouna-barouta",
-  "category": "Santé & Bien-être",
-  "style": "Noir Doré",
-  "title": "Santé mentale",
-  "person": "Mouna Barouta",
-  "handle": "@mouna_barouta",
-  "language": "Darija",
+  "style": "Crystal Glass",
+  "title": "Leg curls before squats",
+  "person": "Samir X.",
+  "handle": "@samirxhao",
+  "language": "Anglais",
   "sync": true,
-  "challenge": "Une coach de vie filmée au bord d'une piscine, qui voulait une vidéo très chic.",
+  "challenge": "Un reel anglais déjà monté, rempli de sous-titres, schémas et faux profil Instagram.",
   "work": [
-   "Étalonnage vert profond, avec grain et vignette",
-   "Dessins dorés qui se tracent seuls sur un tableau",
-   "Titres dorés et petits sous-titres en serif",
-   "Musique au piano composée sur mesure"
+   "Anciens éléments couverts, décor nettoyé derrière le coach",
+   "Schémas d'anatomie refaits en verre",
+   "Wordmark THE SAMIR EFFECT reconstruit",
+   "Voix seule, son sur chaque élément"
   ],
-  "deliverable": "Reel documentaire de 47 s, avec son logo à la fin.",
-  "featured": false,
-  "posterAt": 14.8,
+  "deliverable": "Reel éducatif de 54 s, prêt pour un public international.",
+  "posterAt": 16.4,
+  "loopAt": 15,
   "i18n": {
    "en": {
-    "title": "Mental health",
-    "challenge": "A life coach filmed by a pool, who wanted a very chic video.",
+    "title": "Leg curls before squats",
+    "challenge": "An English reel already edited, full of subtitles, diagrams and a fake Instagram profile.",
     "work": [
-     "Deep green grade with grain and vignette",
-     "Gold drawings that trace themselves on a board",
-     "Gold titles and small serif subtitles",
-     "Piano music composed to measure"
+     "Old elements covered, background cleaned behind the coach",
+     "Anatomy diagrams redone in glass",
+     "THE SAMIR EFFECT wordmark rebuilt",
+     "Voice alone, a sound on every element"
     ],
-    "deliverable": "A 47 s documentary reel, with her logo at the end."
+    "deliverable": "A 54 s educational reel, ready for an international audience."
    },
    "ar": {
-    "title": "الصحة النفسية",
-    "challenge": "لايف كوتش متصوّرة حذا بيسين، و حبّت فيديو شيك برشا.",
+    "title": "Leg curls قبل السكوات",
+    "challenge": "ريل بالإنجليزي ممنتج من قبل، معبّي بالترجمة، الرسومات و بروفيل إنستغرام مزيّف.",
     "work": [
-     "ألوان خضراء غامقة مع غرين و فينيات",
-     "رسومات ذهبية ترسم روحها على سبّورة",
-     "عناوين ذهبية و ترجمة صغيرة بخط سيريف",
-     "موسيقى بيانو مكتوبة على القياس"
+     "العناصر القديمة مغطية، و الخلفية منظفة ورا الكوتش",
+     "رسومات التشريح معاودة بالبلّار",
+     "اللوغو THE SAMIR EFFECT معاود من جديد",
+     "الصوت وحدو، و صوت على كل عنصر"
     ],
-    "deliverable": "ريل وثائقي 47 ثانية، و اللوغو متاعها في الآخر."
+    "deliverable": "ريل تعليمي 54 ثانية، حاضر لجمهور عالمي."
    }
   },
   "hasBefore": true,
-  "dur": 47.4
+  "dur": 53.5
  },
  {
   "id": "sami-essid-migraine",
@@ -853,96 +622,144 @@ window.PROJECTS = [
   "dur": 159.3
  },
  {
-  "id": "psykolchay-confiance",
-  "category": "Santé & Bien-être",
-  "style": "Nuit Lime",
-  "title": "La confiance en soi",
-  "person": "Psykolchay",
-  "handle": "@psykolchay_by_mohamed_salah",
-  "language": "Darija",
-  "sync": false,
-  "challenge": "Un psy filmé dans une pièce claire, avec sous-titres incrustés, qui voulait un montage calme et chic.",
-  "work": [
-   "Pièce assombrie autour de lui, comme un studio",
-   "Une seule idée à l'écran à la fois, en vert citron",
-   "Étapes 1, 2, 3 avec de grands chiffres",
-   "Piano doux sous la voix"
-  ],
-  "deliverable": "Reel de 81 s, calme du début à la fin.",
+  "id": "assil-fashion",
   "featured": false,
-  "posterAt": 76.3,
+  "category": "Mode",
+  "style": "Crystal Glass",
+  "title": "Comment bien s'habiller",
+  "person": "Assil",
+  "handle": "@assil_d02",
+  "language": "Darija",
+  "sync": true,
+  "challenge": "Des conseils mode avec stickers incrustés, et un visage qui devait rester plus grand que les effets.",
+  "work": [
+   "Stickers effacés de l'image",
+   "Vêtements illustrés par des cartes comparatives",
+   "Voix nettoyée et musique",
+   "Logo et page Instagram en fin de vidéo"
+  ],
+  "deliverable": "Reel de 28 s.",
+  "posterAt": 17,
+  "loopAt": 15.5,
   "i18n": {
    "en": {
-    "title": "Self-confidence",
-    "challenge": "A psychologist filmed in a bright room, with burned subtitles, who wanted a calm and chic edit.",
+    "title": "How to dress well",
+    "challenge": "Fashion tips with burned stickers, and a face that had to stay bigger than the effects.",
     "work": [
-     "Room darkened around him, like a studio",
-     "One idea on screen at a time, in lime green",
-     "Steps 1, 2, 3 with big numbers",
-     "Soft piano under the voice"
+     "Stickers removed from the image",
+     "Clothes illustrated with comparison cards",
+     "Voice cleaned and music",
+     "Logo and Instagram page at the end"
     ],
-    "deliverable": "An 81 s reel, calm from start to finish."
+    "deliverable": "A 28 s reel."
    },
    "ar": {
-    "title": "الثقة في روحك",
-    "challenge": "بسيكولوغ متصوّر في بيت مضوّية، فيه ترجمة محروقة، و حبّ مونتاج هادي و شيك.",
+    "title": "كيفاش تلبس مليح",
+    "challenge": "نصايح موضة فيها ستيكرز محروقة، و الوجه لازم يقعد أكبر من الإفكتات.",
     "work": [
-     "البيت مظلّمة حواليه كيف الستوديو",
-     "فكرة وحدة على الشاشة في كل مرّة، بالأخضر الليموني",
-     "مراحل 1، 2، 3 بأرقام كبار",
-     "بيانو هادي تحت الصوت"
+     "الستيكرز مفسوخة من الصورة",
+     "الحوايج مفسّرة بكروت مقارنة",
+     "صوت منظّف و موسيقى",
+     "اللوغو و صفحة الإنستغرام في الآخر"
     ],
-    "deliverable": "ريل 81 ثانية، هادي من الأوّل للآخر."
+    "deliverable": "ريل 28 ثانية."
    }
   },
   "hasBefore": true,
-  "dur": 81.4
+  "dur": 27.6
  },
  {
-  "id": "taieb-terrain",
-  "category": "Immobilier",
-  "style": "Estate Kinetic",
-  "title": "Terrain à Hammamet",
-  "person": "Taieb Louhichi",
-  "handle": "@taieb.louhichi",
-  "language": "Darija",
+  "id": "expert-coaching-oussama",
+  "category": "Coaching & Gym",
+  "style": "Wall Type",
+  "title": "Interview à la salle",
+  "person": "Expert Coaching",
+  "handle": "expert-coaching.tn",
+  "language": "Darija + Français",
   "sync": false,
-  "challenge": "Une visite de terrains de 5 min 32 avec beaucoup de vent : il fallait une version courte qui vend.",
+  "challenge": "Une interview de 2 min 26 filmée devant une salle de sport, avec un ancien élève devenu coach.",
   "work": [
-   "Grands mots plantés dans le ciel, derrière lui et les arbres",
-   "Carte de la Tunisie et contour des terrains dessinés au sol",
-   "Vent retiré de la voix",
-   "Prix et comparaison en cartes"
+   "Grands titres posés dans le mur, qui suivent la caméra",
+   "Mots qui passent derrière les personnes",
+   "Zoom sur la personne qui parle",
+   "Silences et plans sans voix resserrés"
   ],
-  "deliverable": "Démo de 66 s tirée d'une vidéo de 5 min 32.",
+  "deliverable": "Interview de 2 min 11, rythmée du début à la fin.",
   "featured": false,
-  "posterAt": 4.1,
+  "posterAt": 8.2,
   "i18n": {
    "en": {
-    "title": "Land in Hammamet",
-    "challenge": "A 5 min 32 tour of plots with a lot of wind: it needed a short version that sells.",
+    "title": "Interview at the gym",
+    "challenge": "A 2 min 26 interview filmed outside a gym, with a former student who became a coach.",
     "work": [
-     "Big words planted in the sky, behind him and the trees",
-     "Map of Tunisia and plot outlines drawn on the ground",
-     "Wind removed from the voice",
-     "Prices and comparison in cards"
+     "Big titles set into the wall, following the camera",
+     "Words that pass behind the people",
+     "Zoom on whoever speaks",
+     "Silences and voiceless shots tightened"
     ],
-    "deliverable": "A 66 s demo cut from a 5 min 32 video."
+    "deliverable": "A 2 min 11 interview with pace from start to finish."
    },
    "ar": {
-    "title": "أرض في الحمامات",
-    "challenge": "زيارة أراضي 5 دقايق و 32 ثانية فيها برشا ريح: لازمها نسخة قصيرة تبيع.",
+    "title": "مقابلة في الصالة",
+    "challenge": "مقابلة 2 دقايق و 26 ثانية متصوّرة قدّام صالة رياضة، مع تلميذ قديم ولّى كوتش.",
     "work": [
-     "كلمات كبار مزروعة في السماء، ورا راسو و الشجر",
-     "خريطة تونس و حدود الأراضي مرسومة على الأرض",
-     "الريح منحّى من الصوت",
-     "الأسوام و المقارنة في كروت"
+     "عناوين كبار محطوطة في الحيط، تتبّع الكاميرا",
+     "كلمات تتعدّى ورا الناس",
+     "زوم على اللي يحكي",
+     "السكتات و اللقطات اللي بلا صوت مقصوصين"
     ],
-    "deliverable": "ديمو 66 ثانية من فيديو 5 دقايق و 32 ثانية."
+    "deliverable": "مقابلة 2 دقايق و 11 ثانية، فيها ريتم من الأوّل للآخر."
    }
   },
   "hasBefore": true,
-  "dur": 66.3
+  "dur": 131.3
+ },
+ {
+  "id": "fadi-iphone-duo",
+  "featured": false,
+  "category": "Téléphonie & Tech",
+  "style": "Crystal Glass",
+  "title": "iPhone Duo pliable",
+  "person": "Fadi GSM",
+  "handle": "@gsm_fadi",
+  "language": "Darija",
+  "sync": true,
+  "challenge": "Une prise en main de téléphone avec musique d'origine : c'est le produit qui devait rester le sujet.",
+  "work": [
+   "Vidéo du téléphone gardée vivante dans des cartes de verre",
+   "Voix isolée et musique légère composée",
+   "Sound design calé sur chaque élément",
+   "Page de la boutique en héros à la fin"
+  ],
+  "deliverable": "Reel produit de 66 s.",
+  "posterAt": 33,
+  "loopAt": 32,
+  "i18n": {
+   "en": {
+    "title": "Foldable iPhone Duo",
+    "challenge": "A hands-on of a phone with its original music: the product had to stay the subject.",
+    "work": [
+     "Phone footage kept alive inside glass cards",
+     "Voice separated and light music composed",
+     "Sound design timed to every element",
+     "The shop's page as the hero at the end"
+    ],
+    "deliverable": "A 66 s product reel."
+   },
+   "ar": {
+    "title": "iPhone Duo الطوّاي",
+    "challenge": "تجربة تليفون بالموسيقى الأصلية متاعها: المنتوج لازم يقعد هو الموضوع.",
+    "work": [
+     "فيديو التليفون يقعد حيّ داخل كروت بلّار",
+     "الصوت مفصول و موسيقى خفيفة مكتوبة",
+     "ساوند ديزاين مركّب على كل عنصر",
+     "صفحة الحانوت هي البطلة في الآخر"
+    ],
+    "deliverable": "ريل منتوج 66 ثانية."
+   }
+  },
+  "hasBefore": true,
+  "dur": 65.7
  },
  {
   "id": "tunidar-duplex",
@@ -991,6 +808,144 @@ window.PROJECTS = [
   "dur": 54.7
  },
  {
+  "id": "nader-recette-2",
+  "featured": false,
+  "category": "Food",
+  "style": "Crystal Glass",
+  "title": "Recette en voix off",
+  "person": "Nader Khlif",
+  "handle": "@nader_khlif",
+  "language": "Darija",
+  "sync": true,
+  "challenge": "Une voix off sur des images de cuisine : la nourriture restait le sujet.",
+  "work": [
+   "Images de cuisine mises en valeur",
+   "Cartes d'ingrédients et d'étapes",
+   "Voix d'origine conservée",
+   "Sons et musique"
+  ],
+  "deliverable": "Reel recette.",
+  "posterAt": 9.5,
+  "i18n": {
+   "en": {
+    "title": "Voice-over recipe",
+    "challenge": "A voice-over on cooking footage: the food stayed the subject.",
+    "work": [
+     "Cooking shots enhanced",
+     "Ingredient and step cards",
+     "Original voice kept",
+     "Sounds and music"
+    ],
+    "deliverable": "A recipe reel."
+   },
+   "ar": {
+    "title": "وصفة بصوت فوق التصاور",
+    "challenge": "صوت فوق لقطات طياب: الماكلة قعدت هي الموضوع.",
+    "work": [
+     "لقطات الطياب مبرّزة",
+     "كروت المكوّنات و المراحل",
+     "الصوت الأصلي محفوظ",
+     "أصوات و موسيقى"
+    ],
+    "deliverable": "ريل وصفة."
+   }
+  },
+  "hasBefore": true,
+  "dur": 38
+ },
+ {
+  "id": "psykolchay-confiance",
+  "category": "Santé & Bien-être",
+  "style": "Nuit Lime",
+  "title": "La confiance en soi",
+  "person": "Psykolchay",
+  "handle": "@psykolchay_by_mohamed_salah",
+  "language": "Darija",
+  "sync": false,
+  "challenge": "Un psy filmé dans une pièce claire, avec sous-titres incrustés, qui voulait un montage calme et chic.",
+  "work": [
+   "Pièce assombrie autour de lui, comme un studio",
+   "Une seule idée à l'écran à la fois, en vert citron",
+   "Étapes 1, 2, 3 avec de grands chiffres",
+   "Piano doux sous la voix"
+  ],
+  "deliverable": "Reel de 81 s, calme du début à la fin.",
+  "featured": false,
+  "posterAt": 76.3,
+  "i18n": {
+   "en": {
+    "title": "Self-confidence",
+    "challenge": "A psychologist filmed in a bright room, with burned subtitles, who wanted a calm and chic edit.",
+    "work": [
+     "Room darkened around him, like a studio",
+     "One idea on screen at a time, in lime green",
+     "Steps 1, 2, 3 with big numbers",
+     "Soft piano under the voice"
+    ],
+    "deliverable": "An 81 s reel, calm from start to finish."
+   },
+   "ar": {
+    "title": "الثقة في روحك",
+    "challenge": "بسيكولوغ متصوّر في بيت مضوّية، فيه ترجمة محروقة، و حبّ مونتاج هادي و شيك.",
+    "work": [
+     "البيت مظلّمة حواليه كيف الستوديو",
+     "فكرة وحدة على الشاشة في كل مرّة، بالأخضر الليموني",
+     "مراحل 1، 2، 3 بأرقام كبار",
+     "بيانو هادي تحت الصوت"
+    ],
+    "deliverable": "ريل 81 ثانية، هادي من الأوّل للآخر."
+   }
+  },
+  "hasBefore": true,
+  "dur": 81.4
+ },
+ {
+  "id": "tarek-ischios",
+  "featured": false,
+  "category": "Coaching & Gym",
+  "style": "Crystal Glass",
+  "title": "Les ischio-jambiers",
+  "person": "Tarek Ouerghi",
+  "handle": "@trainer_tarek_ouerghi",
+  "language": "Darija + Français",
+  "sync": true,
+  "challenge": "Une vidéo déjà montée : les anciens sous-titres et cartes devaient disparaître.",
+  "work": [
+   "Sous-titres d'origine couverts par une barre de verre",
+   "Nouvelles cartes d'anatomie",
+   "Sons et musique",
+   "Logo et Instagram à la fin"
+  ],
+  "deliverable": "Reel de 44 s.",
+  "posterAt": 2.3,
+  "i18n": {
+   "en": {
+    "title": "The hamstrings",
+    "challenge": "An already edited video: the old subtitles and cards had to disappear.",
+    "work": [
+     "Original subtitles covered by a glass bar",
+     "New anatomy cards",
+     "Sounds and music",
+     "Logo and Instagram at the end"
+    ],
+    "deliverable": "A 44 s reel."
+   },
+   "ar": {
+    "title": "عضلات الفخذ الخلفية",
+    "challenge": "فيديو ممنتج من قبل: الترجمة و الكروت القديمة لازمهم يختفيو.",
+    "work": [
+     "الترجمة الأصلية مغطية ببارة بلّار",
+     "كروت تشريح جديدة",
+     "أصوات و موسيقى",
+     "اللوغو و الإنستغرام في الآخر"
+    ],
+    "deliverable": "ريل 44 ثانية."
+   }
+  },
+  "hasBefore": true,
+  "dur": 46.4
+ },
+ {
   "id": "msi-edgemesa",
   "category": "Téléphonie & Tech",
   "style": "Crystal Night",
@@ -1035,5 +990,50 @@ window.PROJECTS = [
   },
   "hasBefore": true,
   "dur": 57.6
+ },
+ {
+  "id": "tarek-omra-guide",
+  "featured": false,
+  "category": "Voyage & Omra",
+  "style": "Crystal Glass",
+  "title": "Guide Omra",
+  "person": "Tarek Ouerghi",
+  "handle": "@tarek_guide_omra",
+  "language": "Darija",
+  "sync": true,
+  "challenge": "Un face caméra de 71 s au bureau, avec sous-titres incrustés, sur un sujet qui demande du respect.",
+  "work": [
+   "Cartes qui cachent les sous-titres d'origine",
+   "Images à la place du bureau",
+   "Ambiance sans musique, adaptée à l'Omra",
+   "Page et numéro à la fin"
+  ],
+  "deliverable": "Reel d'information.",
+  "i18n": {
+   "en": {
+    "title": "Umrah guide",
+    "challenge": "A 71 s talk to camera at the office, with burned subtitles, on a subject that calls for respect.",
+    "work": [
+     "Cards that hide the original subtitles",
+     "Images instead of the office",
+     "A music-free ambience that suits Umrah",
+     "Page and number at the end"
+    ],
+    "deliverable": "An information reel."
+   },
+   "ar": {
+    "title": "دليل العمرة",
+    "challenge": "حديث 71 ثانية قدّام الكاميرا في المكتب، فيه ترجمة محروقة، على موضوع يستحقّ الاحترام.",
+    "work": [
+     "كروت تغطّي الترجمة الأصلية",
+     "تصاور في بلاصة المكتب",
+     "جو هادي بلا موسيقى يمشي مع العمرة",
+     "الصفحة و النومرو في الآخر"
+    ],
+    "deliverable": "ريل معلومات."
+   }
+  },
+  "hasBefore": true,
+  "dur": 71.4
  }
 ];

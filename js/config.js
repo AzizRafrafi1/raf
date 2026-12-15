@@ -5,7 +5,7 @@ window.SITE = {
   whatsapp: "21654258858",          // numéro complet sans + ni espaces
   phone: "+216 54 258 858",         // numéro affiché
   instagram: "aziz_rafrafiii",      // sans le @
-  email: "azizrafrafi506@gmail.com",
+  email: "rafaeditsvideo@gmail.com",
   media: "media",
   tools: [                         // logiciels sous « Méthode » : enlève ou ajoute une ligne
     { short: "Pr", name: "Premiere Pro", role: "Montage et son", bg: "#00005B", fg: "#9999FF" },

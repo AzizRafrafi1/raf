@@ -161,7 +161,8 @@
   // ---------- portfolio ----------
   const grid = $("#grid"), chips = $("#chips"), more = $("#more");
   const main = P.filter((p) => !p.group || p.id.endsWith("-1"));
-  const order = [...main.filter((p) => p.featured), ...main.filter((p) => !p.featured)];
+  // the order of projects.json: styles alternate, so the first cards a visitor sees are all different
+  const order = main;
   const groupOf = (p) => (p.group ? P.filter((x) => x.group === p.group) : []);
   grid.innerHTML = order.map((p) => {
     const g = groupOf(p);

@@ -282,6 +282,49 @@ window.PROJECTS = [
   "dur": 52.1
  },
  {
+  "id": "tunisie-freelance",
+  "category": "Marques & SaaS",
+  "style": "Launch Film",
+  "title": "Film de lancement",
+  "person": "Tunisie Freelance",
+  "handle": "tunisiefreelance.tn",
+  "language": "Anglais",
+  "sync": false,
+  "challenge": "Présenter une plateforme sans aucune vidéo de départ.",
+  "work": [
+   "Tout créé de zéro : script, voix, interface animée, musique",
+   "Couleurs, logo et mascottes de la vraie marque",
+   "Texte animé calé sur la voix"
+  ],
+  "deliverable": "Reel de 38 s proposé à la plateforme.",
+  "posterAt": 15.6,
+  "loopAt": 14,
+  "i18n": {
+   "en": {
+    "title": "Launch film",
+    "challenge": "Presenting a platform with no starting footage at all.",
+    "work": [
+     "Everything made from scratch: script, voice, animated interface, music",
+     "Colours, logo and mascots of the real brand",
+     "Animated text locked to the voice"
+    ],
+    "deliverable": "A 38 s Reel pitched to the platform."
+   },
+   "ar": {
+    "title": "فيلم لانسمان",
+    "challenge": "نقدّم منصّة من غير حتى فيديو في البداية.",
+    "work": [
+     "كل شي معمول من الصفر: سكريبت، صوت، واجهة متحرّكة، موسيقى",
+     "الألوان، اللوغو و الماسكوت متاع الماركة الحقيقية",
+     "كتيبة متحرّكة مركّبة على الصوت"
+    ],
+    "deliverable": "ريل 38 ثانية مقترح على المنصّة."
+   }
+  },
+  "hasBefore": false,
+  "dur": 38
+ },
+ {
   "id": "mouna-barouta",
   "category": "Santé & Bien-être",
   "style": "Noir Doré",

@@ -1,0 +1,21 @@
+{
+ "name": "Yalla Clients",
+ "short_name": "Yalla Clients",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#20253A",
+ "theme_color": "#20253A",
+ "icons": [
+  {
+   "src": "https://azizrafrafi1.github.io/raf/brand/favicon-96.png",
+   "sizes": "96x96",
+   "type": "image/png"
+  },
+  {
+   "src": "https://azizrafrafi1.github.io/raf/brand/apple-touch-icon.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  }
+ ]
+}
